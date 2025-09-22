@@ -1,0 +1,280 @@
+  <!DOCTYPE html>
+{% extends 'base/index.html' %}
+{% block title %} Home {% endblock %}
+{% load static %}
+{% load i18n %}
+{% block content %}
+
+
+
+  
+    <main class="all-on-4">
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>{% trans "Transform Your Smile in Just One Day"%}</h1>
+                    <div class="subtitle">{% trans "All-on-4 Dental Implants"%}</div>
+                    <p>{% trans "Revolutionary dental implant technology that replaces a full arch of teeth with just four strategically placed implants. Get your confidence back with a permanent, natural-looking smile that lasts a lifetime."%}</p>
+                    <div class="hero-buttons">
+                        <a href="#consultation" class="btn btn-primary">{% trans "Free Consultation"%}</a>
+                        <a href="#benefits" class="btn btn-secondary">{% trans "Learn More"%}</a>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="smile-circle">
+                        <i class="fas fa-smile"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits" id="benefits">
+        <div class="container">
+            <div class="section-header">
+                <h2>{% trans "Why Choose All-on-4?"%}</h2>
+                <p>{% trans "Experience the life-changing benefits of our advanced All-on-4 dental implant system"%}</p>
+            </div>
+            <div class="benefits-grid">
+                <div class="benefit-card fade-in">
+                    <i class="fas fa-bolt"></i>
+                    <h3>{% trans "Same Day Results"%}</h3>
+                    <p>{% trans "Walk in with missing teeth and leave the same day with a beautiful, functional smile. Our streamlined process eliminates the need for multiple appointments over months."%}</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <i class="fas fa-tooth"></i>
+                    <h3>{% trans "Natural Look & Feel"%}</h3>
+                    <p>{% trans "Custom-crafted teeth that look, feel, and function just like your natural teeth. Eat your favorite foods and smile with complete confidence."%}</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <i class="fas fa-user-md"></i>
+                    <h3>{% trans "Minimally Invasive"%}</h3>
+                    <p>{% trans "Only four implants needed per arch, reducing surgical time and promoting faster healing compared to traditional implant methods."%}</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <i class="fas fa-dollar-sign"></i>
+                    <h3>{% trans "Cost-Effective"%}</h3>
+                    <p>{% trans "More affordable than individual implants for each tooth. Get a full arch restoration at a fraction of the cost of traditional methods."%}</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <i class="fas fa-award"></i>
+                    <h3>{% trans "Proven Success"%}</h3>
+                    <p>{% trans "Over 95% success rate with decades of clinical research backing the All-on-4 technique. FDA approved and trusted by dental professionals worldwide."%}</p>
+                </div>
+                <div class="benefit-card fade-in">
+                    <i class="fas fa-lock"></i>
+                    <h3>{% trans "Lifetime Solution"%}</h3>
+                    <p>{% trans "Permanent, fixed teeth that won't slip or fall out. No more denture adhesives or embarrassing moments – just secure, stable teeth."%}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header">
+                <h2>{% trans "The All-on-4 Process"%}</h2>
+                <p>{% trans "Your journey to a new smile in just a few simple steps"%}</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step fade-in">
+                    <div class="step-number">1</div>
+                    <h3>{% trans "Initial Consultation"%}</h3>
+                    <p>{% trans "Comprehensive examination including 3D imaging and digital scans. We'll assess your oral health, discuss your goals, and create a personalized treatment plan."%}</p>
+                </div>
+                <div class="process-step fade-in">
+                    <div class="step-number">2</div>
+                    <h3>{% trans "Treatment Planning"%}</h3>
+                    <p>{% trans "Using advanced computer modeling, we plan the exact placement of your implants for optimal support and aesthetics. Your temporary teeth are pre-fabricated."%}</p>
+                </div>
+                <div class="process-step fade-in">
+                    <div class="step-number">3</div>
+                    <h3>{% trans "Surgery Day"%}</h3>
+                    <p>{% trans "Four implants are strategically placed in areas of maximum bone density. Temporary teeth are attached immediately, so you leave with a functional smile."%}</p>
+                </div>
+                <div class="process-step fade-in">
+                    <div class="step-number">4</div>
+                    <h3>{% trans "Healing Period"%}</h3>
+                    <p>{% trans "Over 3-6 months, your implants integrate with your jawbone. During this time, you'll wear your temporary teeth and follow our care instructions."%}</p>
+                </div>
+                <div class="process-step fade-in">
+                    <div class="step-number">5</div>
+                    <h3>{% trans "Final Restoration"%}</h3>
+                    <p>{% trans "Once healing is complete, we'll place your permanent, custom-crafted teeth. Made from high-quality materials, designed to last a lifetime."%}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>{% trans "Frequently Asked Questions"%}</h2>
+                <p>{% trans "Get answers to the most common questions about All-on-4 dental implants"%}</p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>{% trans "How long do All-on-4 implants last?"%}</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>{% trans "With proper care and maintenance, All-on-4 implants can last 20-25 years or even a lifetime. The implants themselves are made of titanium and integrate permanently with your jawbone, while the prosthetic teeth may need replacement after 10-15 years depending on wear."%}</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>{% trans "Is the All-on-4 procedure painful?"%}</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>{% trans "The procedure is performed under local anesthesia and sedation options are available for your comfort. Most patients report minimal discomfort, and any post-operative pain is typically manageable with prescribed pain medication for just a few days."%}</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>{% trans "Am I a candidate for All-on-4?"%}</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>{% trans "Most people who have lost most or all of their teeth are candidates for All-on-4. Even patients with significant bone loss can often receive All-on-4 implants due to the angled placement technique that maximizes use of available bone."%}</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>{% trans "What can I eat with All-on-4 implants?"%}</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>{% trans "After the initial healing period, you can eat virtually anything you want! All-on-4 implants restore about 90% of your natural chewing power, allowing you to enjoy steaks, apples, corn on the cob, and other foods you may have avoided with dentures."%}</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>{% trans "How much do All-on-4 implants cost?"%}</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>{% trans "The cost varies depending on your specific needs and location, but All-on-4 is typically more cost-effective than individual implants for each tooth. Many patients find it's a worthwhile investment in their quality of life. We offer financing options to make treatment more accessible."%}</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>{% trans "How do I care for All-on-4 implants?"%}</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        <p>{% trans "Care is similar to natural teeth – brush twice daily, floss regularly, and visit your dentist for check-ups. Special floss threaders or water flossers may be recommended to clean around the implants effectively."%}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta" id="consultation">
+        <div class="container">
+            <h2>{% trans "Ready to Transform Your Smile?"%}</h2>
+            <p>{% trans "Take the first step towards a confident, beautiful smile. Schedule your free consultation today and discover if All-on-4 dental implants are right for you."%}</p>
+            <div class="cta-buttons">
+                <a href="tel:+355694869582" class="btn btn-primary">
+                    <i class="fas fa-phone"></i> Call Now: +355 69 486 9582
+                </a>
+                <a href="{% url 'contact' %}" class="btn btn-secondary">
+                    <i class="fas fa-calendar"></i> {% trans "Schedule Online"%}
+                </a>
+            </div>
+        </div>
+    </section>
+</main>
+    <script>
+        // FAQ Accordion functionality
+        function initFAQ() {
+            const faqItems = document.querySelectorAll('.faq-item');
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                
+                question.addEventListener('click', function() {
+                    const isActive = item.classList.contains('active');
+                    
+                    // Close all other items
+                    faqItems.forEach(otherItem => {
+                        if (otherItem !== item) {
+                            otherItem.classList.remove('active');
+                        }
+                    });
+                    
+                    // Toggle current item
+                    if (isActive) {
+                        item.classList.remove('active');
+                    } else {
+                        item.classList.add('active');
+                    }
+                });
+            });
+        }
+
+        // Smooth scrolling for navigation links
+        function initSmoothScroll() {
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    const targetElement = document.querySelector(targetId);
+                    
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        }
+
+        // Intersection Observer for animations
+        function initScrollAnimations() {
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all fade-in elements
+            document.querySelectorAll('.fade-in').forEach(el => {
+                observer.observe(el);
+            });
+        }
+
+        // Initialize all functionality when DOM is loaded
+        document.addEventListener('DOMContentLoaded', function() {
+            initFAQ();
+            initSmoothScroll();
+            initScrollAnimations();
+        });
+
+        // Button click tracking
+        document.querySelectorAll('.btn').forEach(button => {
+            button.addEventListener('click', function(e) {
+                // Add button press effect
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 150);
+            });
+        });
+    </script>
+{% endblock%}

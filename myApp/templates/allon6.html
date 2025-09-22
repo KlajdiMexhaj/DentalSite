@@ -1,0 +1,431 @@
+  <!DOCTYPE html>
+{% extends 'base/index.html' %}
+{% block title %} Home {% endblock %}
+{% load static %}
+{% load i18n %}
+{% block content %}
+
+
+
+  
+  <main class="all-on-6">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-container">
+                <div class="hero-content">
+                    <h1>{% trans "All-on-6 Dental Implants"%}</h1>
+                    <p class="subtitle">{% trans "Revolutionary Full-Mouth Restoration"%}</p>
+                    <p class="description">{% trans "Transform your smile in just one day with our advanced All-on-6 implant technology. Get a complete set of permanent, natural-looking teeth that function just like your original teeth."%}</p>
+                    <a href="{% url 'contact' %}" class="cta-button">{% trans "Schedule Free Consultation"%}</a>
+                </div>
+                <div class="hero-image">
+                    <img src="{% static 'img/allon6implant.jpeg' %}" alt="All-on-6 Dental Implants Result">
+                </div>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits">
+            <div class="container">
+                <h2 class="section-title">{% trans "Why Choose All-on-6?"%}</h2>
+                <p class="section-subtitle">{% trans "Discover the life-changing benefits of our advanced All-on-6 dental implant system"%}</p>
+                
+                <div class="benefits-grid">
+                    <div class="benefit-card">
+                        <div class="benefit-icon">⚡</div>
+                        <h3>{% trans "Same-Day Results"%}</h3>
+                        <p>{% trans "Walk in with missing or damaged teeth and leave the same day with a beautiful, functional smile. Our streamlined process eliminates multiple visits and lengthy waiting periods."%}</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">💪</div>
+                        <h3>{% trans "Superior Stability"%}</h3>
+                        <p>{% trans "Six strategically placed implants provide exceptional stability and support for your new teeth, allowing you to eat, speak, and smile with complete confidence."%}</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🔬</div>
+                        <h3>{% trans "Advanced Technology"%}</h3>
+                        <p>{% trans "We use cutting-edge 3D imaging and computer-guided placement to ensure precise implant positioning and optimal results every time."%}</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">💎</div>
+                        <h3>{% trans "Natural Appearance"%}</h3>
+                        <p>{% trans "Custom-crafted teeth designed to match your facial features and desired aesthetic, creating a natural, beautiful smile that looks completely authentic."%}</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">⏰</div>
+                        <h3>{% trans "Long-Lasting Solution"%}</h3>
+                        <p>{% trans "With proper care, All-on-6 implants can last decades, providing a permanent solution that eliminates the need for denture adhesives or frequent replacements."%}</p>
+                    </div>
+                    
+                    <div class="benefit-card">
+                        <div class="benefit-icon">🍎</div>
+                        <h3>{% trans "Eat What You Love"%}</h3>
+                        <p>{% trans "Enjoy all your favorite foods again without restriction. From crispy apples to tender steaks, your new teeth function just like natural teeth."%}</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process">
+            <div class="container">
+                <h2 class="section-title">{% trans "Your Journey to a New Smile"%}</h2>
+                <p class="section-subtitle">{% trans "Our proven 4-step process ensures exceptional results with minimal discomfort"%}</p>
+                
+                <div class="process-timeline">
+                    <div class="process-step">
+                        
+                        <div class="process-content">
+                            <div class="process-card">
+                                <h3>{% trans "Comprehensive Consultation"%}</h3>
+                                <p>{% trans "We begin with a thorough examination using advanced 3D imaging to assess your oral health and bone structure. Our team will discuss your goals and create a personalized treatment plan tailored to your specific needs."%}</p>
+                              
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                      
+                        <div class="process-content">
+                            <div class="process-card">
+                                <h3>{% trans "Precise Implant Placement"%}</h3>
+                                <p>{% trans "Using computer-guided surgery, we strategically place six titanium implants at optimal angles to maximize stability and support. This minimally invasive technique reduces healing time and discomfort."%}</p>
+                               
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                    
+                        <div class="process-content">
+                            <div class="process-card">
+                                <h3>{% trans "Immediate Teeth Attachment"%}</h3>
+                                <p>{% trans "Your custom-designed temporary teeth are attached to the implants the same day, allowing you to leave with a complete, functional smile. These temporary teeth look great and function well during healing."%}</p>
+                                
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="process-step">
+                        
+                        <div class="process-content">
+                            <div class="process-card">
+                                <h3>{% trans "Final Restoration"%}</h3>
+                                <p>{% trans "After 3-6 months of healing, we replace your temporary teeth with your final, permanent restoration. These are crafted from high-quality materials for optimal aesthetics and durability."%}</p>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison Section -->
+        <section class="comparison">
+            <div class="container">
+                <h2 class="section-title">{% trans "All-on-6 vs. Traditional Options"%}</h2>
+                <p class="section-subtitle">{% trans "See why All-on-6 implants are the superior choice for full-mouth restoration"%}</p>
+                
+                <div class="comparison-table">
+                    <div class="comparison-header">
+                        <div>{% trans "Feature"%}</div>
+                        <div>{% trans "All-on-6 Implants"%}</div>
+                        <div>{% trans "Traditional Dentures"%}</div>
+                    </div>
+                    
+                    <div class="comparison-row">
+                        <div class="comparison-cell">{% trans "Stability"%}</div>
+                        <div class="comparison-cell highlight">{% trans "Permanent & Secure"%}</div>
+                        <div class="comparison-cell">{% trans "Can Slip or Move"%}</div>
+                    </div>
+                    
+                    <div class="comparison-row">
+                        <div class="comparison-cell">{% trans "Eating Ability"%}</div>
+                        <div class="comparison-cell highlight">{% trans "All Foods"%}</div>
+                        <div class="comparison-cell">{% trans "Limited Diet"%}</div>
+                    </div>
+                    
+                    <div class="comparison-row">
+                        <div class="comparison-cell">{% trans "Bone Preservation"%}</div>
+                        <div class="comparison-cell highlight">{% trans "Prevents Bone Loss"%}</div>
+                        <div class="comparison-cell">{% trans "Continued Bone Loss"%}</div>
+                    </div>
+                    
+                    <div class="comparison-row">
+                        <div class="comparison-cell">{% trans "Maintenance"%}</div>
+                        <div class="comparison-cell highlight">{% trans "Brush & Floss"%}</div>
+                        <div class="comparison-cell">{% trans "Remove & Soak Daily"%}</div>
+                    </div>
+                    
+                    <div class="comparison-row">
+                        <div class="comparison-cell">{% trans "Longevity"%}</div>
+                        <div class="comparison-cell highlight">{% trans "20+ Years"%}</div>
+                        <div class="comparison-cell">{% trans "5-7 Years"%}</div>
+                    </div>
+                    
+                    <div class="comparison-row">
+                        <div class="comparison-cell">{% trans "Comfort"%}</div>
+                        <div class="comparison-cell highlight">{% trans "Like Natural Teeth"%}</div>
+                        <div class="comparison-cell">{% trans "May Cause Sores"%}</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="faq">
+            <div class="container">
+                <h2 class="section-title">{% trans "Frequently Asked Questions"%}</h2>
+                <p class="section-subtitle">{% trans "Get answers to the most common questions about All-on-6 dental implants"%}</p>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>{% trans "How long does the All-on-6 procedure take?"%}</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        {% trans "The entire procedure typically takes 2-4 hours per arch. You'll receive your temporary teeth the same day, allowing you to leave with a complete smile. The final restoration is placed after 3-6 months of healing."%}"
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>{% trans "Is the All-on-6 procedure painful?"%}</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        {% trans "Most patients experience minimal discomfort. We use advanced anesthesia techniques and provide detailed post-operative care instructions. Most patients return to normal activities within a few days."%}
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>{% trans "How do I care for my All-on-6 implants?"%}</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        {% trans "Care for your All-on-6 implants just like natural teeth - brush twice daily, floss regularly, and visit us for routine checkups. We'll provide special tools and techniques for optimal oral hygiene."%}
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>{% trans "What is the success rate of All-on-6 implants?"%}</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        {% trans "All-on-6 implants have a success rate of over 95%. With proper care and regular dental visits, your implants can last decades, making them an excellent long-term investment in your oral health."%}
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>{% trans "Am I a candidate for All-on-6 implants?"%}</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        {% trans "Most patients with missing or failing teeth are candidates for All-on-6. Even if you have some bone loss, our advanced techniques can often work around this. A comprehensive consultation will determine your eligibility."%}
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>{% trans "How much do All-on-6 implants cost?"%}</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        {% trans "The cost varies based on individual needs and complexity. We offer flexible financing options and will provide a detailed treatment plan with transparent pricing during your consultation. Many patients find the long-term value exceptional compared to traditional alternatives."%}
+                    </div>
+                </div>
+                
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>{% trans "Can I eat normally with All-on-6 implants?"%}</span>
+                        <span class="faq-toggle">+</span>
+                    </div>
+                    <div class="faq-answer">
+                        {% trans "Yes! After the initial healing period, you can eat virtually anything you want. Unlike traditional dentures, All-on-6 implants restore full chewing function, allowing you to enjoy all your favorite foods without restriction."%}
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Technology Section -->
+        <section class="technology">
+            <div class="container">
+                <h2 class="section-title">{% trans "Cutting-Edge Technology"%}</h2>
+                <p class="section-subtitle">{% trans "We use the most advanced dental technology to ensure precise, predictable results"%}</p>
+                
+                <div class="tech-grid">
+                    <div class="tech-content">
+                        <h3>{% trans "3D Imaging & Planning"%}</h3>
+                        <p>{% trans "Our state-of-the-art 3D cone beam CT scanner provides detailed images of your jaw structure, allowing us to plan your treatment with millimeter precision."%}</p>
+                        
+                        <h3>{% trans "Computer-Guided Surgery"%}</h3>
+                        <p>{% trans "Using advanced surgical guides, we place implants with unmatched accuracy, reducing surgery time and improving healing outcomes."%}</p>
+                        
+                        <h3>{% trans "Digital Smile Design"%}</h3>
+                        <p>{% trans "Preview your new smile before treatment begins. Our digital design process ensures your new teeth perfectly complement your facial features."%}</p>
+                    </div>
+                    
+                   
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">{% trans "What Our Patients Say"%}</h2>
+                <p class="section-subtitle">{% trans "Real stories from patients who transformed their lives with All-on-6 implants"%}</p>
+                
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">
+                         
+                        </div>
+                        <p class="testimonial-text">{% trans "I can't believe the difference! I went from being embarrassed to smile to feeling confident and beautiful. The procedure was easier than I expected, and the results are incredible."%}</p>
+                        <h4 class="testimonial-name">Sarah M.</h4>
+                        <p class="testimonial-age">Age 52</p>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">
+                           
+                        </div>
+                        <p class="testimonial-text">{% trans '"After years of denture problems, All-on-6 implants gave me my life back. I can eat steak again! The team was professional and caring throughout the entire process."'%}</p>
+                        <h4 class="testimonial-name">Robert K.</h4>
+                        <p class="testimonial-age">Age 67</p>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="testimonial-avatar">
+                         
+                        </div>
+                        <p class="testimonial-text">{% trans '"The same-day results were amazing! I walked in with damaged teeth and left with a beautiful smile. Two years later, I still get compliments on my teeth every day."'%}</p>
+                        <h4 class="testimonial-name">Maria L.</h4>
+                        <p class="testimonial-age">Age 45</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final CTA Section -->
+        <section class="final-cta">
+            <div class="container">
+                <h2>{% trans "Ready to Transform Your Smile?"%}</h2>
+                <p>{% trans "Don't wait another day to get the confident smile you deserve. Schedule your free consultation today and discover how All-on-6 implants can change your life."%}</p>
+                <a href="{% url 'contact' %}" class="cta-button">{% trans "Get Your Free Consultation"%}</a>
+                
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>5000+</h3>
+                        <p>{% trans "Successful Procedures"%}</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>15+</h3>
+                        <p>{% trans "Years Experience"}</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>98%</h3>
+                        <p>{% trans "Patient Satisfaction"%}</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>24/7</h3>
+                        <p>{% trans "Patient Support"%}</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // FAQ Toggle Functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            const faqItems = document.querySelectorAll('.all-on-6 .faq-item');
+            
+            faqItems.forEach(item => {
+                const question = item.querySelector('.faq-question');
+                
+                question.addEventListener('click', () => {
+                    const isActive = item.classList.contains('active');
+                    
+                    // Close all FAQ items
+                    faqItems.forEach(faq => faq.classList.remove('active'));
+                    
+                    // Open clicked item if it wasn't active
+                    if (!isActive) {
+                        item.classList.add('active');
+                    }
+                });
+            });
+        });
+
+        // Smooth scrolling for CTA buttons
+        document.addEventListener('DOMContentLoaded', function() {
+            const ctaButtons = document.querySelectorAll('a[href="#consultation"]');
+            
+            ctaButtons.forEach(button => {
+                button.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    // In a real implementation, this would scroll to a consultation form
+                    alert('Consultation form would appear here. Contact: [Your Phone Number]');
+                });
+            });
+        });
+
+        // Add scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe elements for animation
+        document.addEventListener('DOMContentLoaded', function() {
+            const animatedElements = document.querySelectorAll('.all-on-6 .benefit-card, .all-on-6 .process-card, .all-on-6 .faq-item, .all-on-6 .gallery-item, .all-on-6 .testimonial-card');
+            
+            animatedElements.forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(30px)';
+                el.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(el);
+            });
+        });
+
+        // Add floating animation to benefit icons
+        document.addEventListener('DOMContentLoaded', function() {
+            const icons = document.querySelectorAll('.all-on-6 .benefit-icon');
+            
+            icons.forEach((icon, index) => {
+                icon.style.animation = `all-on-6-float 3s ease-in-out infinite ${index * 0.5}s`;
+            });
+        });
+
+        // Add floating keyframe animation
+        const style = document.createElement('style');
+        style.textContent = `
+            @keyframes all-on-6-float {
+                0%, 100% { transform: translateY(0px); }
+                50% { transform: translateY(-10px); }
+            }
+        `;
+        document.head.appendChild(style);
+    </script>
+
+
+{% endblock%}

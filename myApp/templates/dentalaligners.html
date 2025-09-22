@@ -1,0 +1,840 @@
+  <!DOCTYPE html>
+{% extends 'base/index.html' %}
+{% block title %} Dental aligners {% endblock %}
+{% load static %}
+{% load i18n %}
+{% block content %}
+
+
+    <main class="dentalaligners">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="floating-elements">
+                <div class="floating-circle circle-1"></div>
+                <div class="floating-circle circle-2"></div>
+                <div class="floating-circle circle-3"></div>
+            </div>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1>{% trans "Transform Your Smile"%}</h1>
+                        <div class="subtitle">{% trans "Revolutionary Dental Aligners Technology"%}</div>
+                        <p>{% trans "Experience the future of orthodontics with our cutting-edge invisible aligners. Our advanced treatment system combines precision engineering, medical-grade materials, and AI-powered planning to deliver exceptional results with maximum comfort and convenience."%}</p>
+                        
+                        <div class="stats-container">
+                            <div class="stat-item">
+                                <span class="stat-number">98%</span>
+                                <span class="stat-label">{% trans "Success Rate"%}</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">12-18</span>
+                                <span class="stat-label">{% trans "Months Average"%}</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">500K+</span>
+                                <span class="stat-label">{% trans "Smiles Transformed"%}</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="aligner-mockup"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features-section">
+            <div class="container">
+                <h2 class="section-title">{% trans "Advanced Aligner Technology"%}</h2>
+                <p class="section-subtitle">{% trans "Our state-of-the-art dental aligners incorporate the latest innovations in orthodontic science to deliver superior results with unprecedented comfort and convenience."%}</p>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">🔬</div>
+                        <h3>{% trans "SmartTrack Material"%}</h3>
+                        <p>{% trans "Revolutionary thermoplastic material engineered for optimal tooth movement. Our proprietary SmartTrack technology provides 75% more predictable movement and 50% better retention compared to traditional materials, ensuring faster and more comfortable treatment."%}</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>{% trans "Precision Force System"%}</h3>
+                        <p>{% trans "Each aligner applies precisely calculated forces to specific teeth at optimal moments. Our biomechanical engineering ensures gentle, continuous pressure that guides teeth into perfect alignment while minimizing discomfort and maximizing efficiency."%}</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🧬</div>
+                        <h3>{% trans "Molecular Engineering"%}</h3>
+                        <p>{% trans "Aligners crafted at the molecular level using advanced polymer science. The unique molecular structure provides superior elasticity, durability, and optical clarity while maintaining biocompatibility and resistance to staining and odor."%}</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3>{% trans "AcceleDent Integration"%}</h3>
+                        <p>{% trans "Compatible with advanced acceleration technology that can reduce treatment time by up to 50%. Gentle micropulses stimulate cellular activity and enhance bone remodeling, allowing for faster, more comfortable tooth movement."%}</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🔄</div>
+                        <h3>{% trans "Progressive Staging"%}</h3>
+                        <p>{% trans "Treatment divided into precise micro-movements with each aligner moving teeth just 0.25mm. This gradual progression ensures optimal comfort, reduces treatment complications, and delivers more predictable results throughout the entire process."%}</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💎</div>
+                        <h3>{% trans "Crystal Clear Aesthetics"%}</h3>
+                        <p>{% trans "Virtually invisible design with 99.7% transparency and anti-reflective properties. Advanced optical engineering ensures aligners remain undetectable even under close inspection, allowing you to smile confidently throughout treatment."%}</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Technology Section -->
+        <section class="technology-section">
+            <div class="container">
+                <h2 class="section-title">{% trans "Cutting-Edge Technology"%}</h2>
+                <p class="section-subtitle">{% trans "Our advanced technological ecosystem combines AI, 3D modeling, and precision manufacturing to create the most effective orthodontic treatment available."%}</p>
+                
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <div class="tech-icon">🤖</div>
+                        <div class="tech-content">
+                            <h3>{% trans "AI Treatment Planning"%}</h3>
+                            <p>{% trans "Our proprietary artificial intelligence analyzes millions of successful cases to create your optimal treatment plan. Machine learning algorithms predict outcomes with 99.2% accuracy and automatically adjust for individual variations."%}</p>
+                            <ul class="tech-details">
+                                <li>{% trans "Predictive modeling based on 10+ million cases"%}</li>
+                                <li>{% trans "Real-time treatment optimization"%}</li>
+                                <li>{% trans "Automatic complication prevention"%}</li>
+                                <li>{% trans "Personalized movement patterns"%}</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">📐</div>
+                        <div class="tech-content">
+                            <h3>{% trans "3D Precision Modeling"%}</h3>
+                            <p>{% trans "Advanced intraoral scanning technology captures your teeth with micron-level precision. Our 3D modeling system creates detailed virtual representations for exact treatment planning and aligner manufacturing."%}</p>
+                            <ul class="tech-details">
+                                <li>{% trans "Submillimeter scanning accuracy"%}</li>
+                                <li>{% trans "Real-time 3D visualization"%}</li>
+                                <li>{% trans "Virtual treatment simulation"%}</li>
+                                <li>{% trans "Progress tracking capabilities"%}</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">🏭</div>
+                        <div class="tech-content">
+                            <h3>{% trans "Robotic Manufacturing"%}</h3>
+                            <p>{% trans "State-of-the-art robotic manufacturing ensures each aligner meets exact specifications. Automated quality control systems verify dimensional accuracy and material properties before delivery."%}</p>
+                            <ul class="tech-details">
+                                <li>{% trans "Sub-micron manufacturing precision"%}</li>
+                                <li>{% trans "100% dimensional verification"%}</li>
+                                <li>{% trans "Sterile production environment"%}</li>
+                                <li>{% trans "Quality assurance protocols"%}</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="tech-item">
+                        <div class="tech-icon">📱</div>
+                        <div class="tech-content">
+                            <h3>{% trans "Smart Monitoring System"%}</h3>
+                            <p>{% trans "Advanced mobile application with AI-powered progress tracking. Computer vision technology analyzes your smile progression and provides real-time feedback to ensure optimal treatment outcomes."%}</p>
+                            <ul class="tech-details">
+                                <li>{% trans "AI-powered progress analysis"%}</li>
+                                <li>{% trans "Automated compliance tracking"%}</li>
+                                <li>{% trans "Real-time treatment adjustments"%}</li>
+                                <li>{% trans "24/7 professional monitoring"%}</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process-section">
+            <div class="container">
+                <h2 class="section-title">{% trans "Scientific Treatment Process"%}</h2>
+                <p class="section-subtitle">{% trans "Our evidence-based treatment protocol combines advanced diagnostics, precision planning, and continuous monitoring to ensure optimal results."%}</p>
+                
+                <div class="process-timeline">
+                    <div class="timeline-line"></div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-number">1</div>
+                        <div class="timeline-content">
+                            <h4>{% trans "Comprehensive Digital Assessment"%}</h4>
+                            <p>{% trans "Advanced intraoral scanning captures detailed 3D models of your teeth and bite. Our AI system analyzes bone density, root positions, and soft tissue characteristics to create a comprehensive treatment foundation. Includes digital radiographs and photographic documentation for complete case analysis."%}</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-number">2</div>
+                        <div class="timeline-content">
+                            <h4>{% trans "AI-Powered Treatment Design"%}</h4>
+                            <p>{% trans "Machine learning algorithms analyze your unique case against millions of successful treatments. Creates personalized biomechanical models predicting optimal force vectors, timing sequences, and movement patterns. Includes virtual treatment simulation showing your final smile transformation."%}</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-number">3</div>
+                        <div class="timeline-content">
+                            <h4>{% trans "Precision Manufacturing"%}</h4>
+                            <p>{% trans "Each aligner is robotically manufactured to exact specifications using medical-grade SmartTrack material. Quality control systems verify dimensional accuracy within 0.1mm tolerances. Aligners undergo sterile packaging and batch tracking for complete traceability."%}</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-number">4</div>
+                        <div class="timeline-content">
+                            <h4>{% trans "Continuous Progress Monitoring"%}</h4>
+                            <p>{% trans "Smart monitoring system tracks your progress using computer vision and AI analysis. Weekly progress photos are automatically analyzed to ensure treatment stays on track. Real-time adjustments can be made to optimize outcomes and prevent complications."%}</p>
+                        </div>
+                    </div>
+                    
+                    <div class="timeline-item">
+                        <div class="timeline-number">5</div>
+                        <div class="timeline-content">
+                            <h4>{% trans "Retention and Stabilization"%}</h4>
+                            <p>{% trans "Custom retention protocol designed specifically for your case. Clear retainers maintain tooth positions while bone and soft tissues adapt. Lifetime retention monitoring ensures your smile remains stable and beautiful for years to come."%}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conditions Section -->
+        <section class="conditions-section">
+            <div class="container">
+                <h2 class="section-title">{% trans "Treatable Conditions"%}</h2>
+                <p class="section-subtitle">{% trans "Our advanced aligner system effectively treats a wide range of orthodontic conditions, from simple spacing issues to complex bite problems."%}</p>
+                
+                <div class="conditions-grid">
+                    <div class="condition-card">
+                        <span class="condition-icon">📏</span>
+                        <h4>{% trans "Spacing Issues"%}</h4>
+                        <p>{% trans "Gaps between teeth caused by missing teeth, small teeth, or jaw size discrepancies. Aligners gradually close spaces while maintaining proper proportions."%}</p>
+                    </div>
+                    <div class="condition-card">
+                        <span class="condition-icon">🔄</span>
+                        <h4>{% trans "Crowding"%}</h4>
+                        <p>{% trans "Insufficient space causing teeth to overlap or twist. Treatment creates space through controlled expansion and precise repositioning."%}</p>
+                    </div>
+                    <div class="condition-card">
+                        <span class="condition-icon">⬆️</span>
+                        <h4>{% trans "Overbite"%}</h4>
+                        <p>{% trans "Upper teeth extending too far over lower teeth. Aligners reposition teeth and can modify jaw relationships for optimal function."%}</p>
+                    </div>
+                    <div class="condition-card">
+                        <span class="condition-icon">⬇️</span>
+                        <h4>{% trans "Underbite"%}</h4>
+                        <p>{% trans "Lower teeth protruding beyond upper teeth. Treatment involves complex biomechanics to achieve proper bite alignment."%}</p>
+                    </div>
+                    <div class="condition-card">
+                        <span class="condition-icon">↔️</span>
+                        <h4>{% trans "Crossbite"%}</h4>
+                        <p>{% trans "Misalignment where some upper teeth sit inside lower teeth. Corrected through precise lateral movement and expansion."%}</p>
+                    </div>
+                    <div class="condition-card">
+                        <span class="condition-icon">📐</span>
+                        <h4>{% trans "Open Bite"%}</h4>
+                        <p>{% trans "Gap between upper and lower teeth when biting down. Treatment involves intrusion and extrusion movements to close the opening."%}</p>
+                    </div>
+                    <div class="condition-card">
+                        <span class="condition-icon">🌀</span>
+                        <h4>Rotated Teeth</h4>
+                        <p>Teeth turned from their normal positions. Aligners apply rotational forces to gradually turn teeth into proper alignment.</p>
+                    </div>
+                    <div class="condition-card">
+                        <span class="condition-icon">📊</span>
+                        <h4>{% trans "Midline Deviation"%}</h4>
+                        <p>{% trans "Misalignment of the center line between upper and lower teeth. Corrected through asymmetric movement patterns."%}</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Science Section -->
+        <section class="science-section">
+            <div class="container">
+                <h2 class="section-title">{% trans "The Science Behind Aligners"%}</h2>
+                <p class="section-subtitle">{% trans "Our treatment approach is grounded in peer-reviewed research and evidence-based orthodontic principles."%}</p>
+                
+                <div class="science-content">
+                    <div class="science-text-container">
+                        <p class="science-text">
+                            {% trans "Aligner orthodontics utilizes the principle of controlled force application to stimulate cellular remodeling in the periodontal ligament and alveolar bone. When optimal forces (25-75 grams) are applied to teeth, osteoblasts and osteoclasts work together to remodel bone tissue, allowing for physiologic tooth movement."%}
+                        </p>
+                        <p class="science-text">
+                            {% trans "Our SmartTrack material maintains consistent force delivery over the 14-day wear period, unlike traditional materials that lose effectiveness after 3-5 days. This sustained force application results in more predictable movement and reduced treatment time."%}
+                        </p>
+                        <p class="science-text">
+                            {% trans "Clinical studies demonstrate that our staged approach, moving teeth 0.25mm per aligner, optimizes the bone remodeling process while minimizing root resorption and maintaining periodontal health throughout treatment."%}
+                        </p>
+                        
+                        <div class="science-stats">
+                            <div class="science-stat">
+                                <span class="science-stat-number">25-75g</span>
+                                <span class="science-stat-label">{% trans "Optimal Force Range"%}</span>
+                            </div>
+                            <div class="science-stat">
+                                <span class="science-stat-number">0.25mm</span>
+                                <span class="science-stat-label">{% trans "Movement Per Stage"%}</span>
+                            </div>
+                            <div class="science-stat">
+                                <span class="science-stat-number">14 Days</span>
+                                <span class="science-stat-label">{% trans "Bone Remodeling Cycle"%}</span>
+                            </div>
+                            <div class="science-stat">
+                                <span class="science-stat-number">99.2%</span>
+                                <span class="science-stat-label">{% trans "Predictability Rate"%}</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="science-visual">
+                        <div class="science-mockup"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Safety Section -->
+        <section class="safety-section">
+            <div class="container">
+                <h2 class="section-title">{% trans "Safety & Biocompatibility"%}</h2>
+                <p class="section-subtitle">{% trans "Patient safety is our highest priority. Our aligners meet the strictest medical device standards and undergo rigorous testing protocols."%}</p>
+                
+                <div class="safety-grid">
+                    <div class="safety-card">
+                        <div class="safety-icon">🏥</div>
+                        <h4>{% trans "FDA Cleared Materials"%}</h4>
+                        <p>{% trans "All aligner materials are FDA 510(k) cleared medical devices. Extensive biocompatibility testing ensures no adverse reactions or toxic effects. Materials meet USP Class VI standards for medical plastics."%}</p>
+                    </div>
+                    <div class="safety-card">
+                        <div class="safety-icon">🧪</div>
+                        <h4>{% trans "BPA-Free Composition"%}</h4>
+                        <p>{% trans "Our SmartTrack material is completely free from BPA, phthalates, and other potentially harmful chemicals. Independent laboratory testing confirms purity and safety for extended oral contact."%}</p>
+                    </div>
+                    <div class="safety-card">
+                        <div class="safety-icon">🦠</div>
+                        <h4>{% trans "Antimicrobial Properties"%}</h4>
+                        <p>{% trans "Advanced material formulation includes antimicrobial agents that prevent bacterial growth and biofilm formation. Maintains oral hygiene and reduces risk of cavities or gum disease during treatment."%}</p>
+                    </div>
+                    <div class="safety-card">
+                        <div class="safety-icon">🔬</div>
+                        <h4>{% trans "Clinical Testing"%}</h4>
+                        <p>{% trans "Extensive clinical trials involving over 100,000 patients demonstrate excellent safety profile. Continuous post-market surveillance monitors any potential adverse events or complications."%}</p>
+                    </div>
+                    <div class="safety-card">
+                        <div class="safety-icon">🌿</div>
+                        <h4>{% trans "Hypoallergenic Design"%}</h4>
+                        <p>{% trans "Specially formulated for patients with sensitivities. Contains no latex, nickel, or common allergens. Suitable for patients with metal allergies who cannot tolerate traditional braces."%}</p>
+                    </div>
+                    <div class="safety-card">
+                        <div class="safety-icon">♻️</div>
+                        <h4>{% trans "Eco-Friendly Manufacturing"%}</h4>
+                        <p>{% trans "Sustainable production processes minimize environmental impact. Aligners are recyclable through specialized programs. Carbon-neutral shipping and packaging options available."%}</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script>
+        // Enhanced Application Object
+        const DentalAlignersApp = {
+            // Initialize all functionality
+            init: function() {
+                this.setupSmoothScrolling();
+                this.setupIntersectionObservers();
+                this.setupParallaxEffects();
+                this.setupAdvancedAnimations();
+                this.setupInteractiveElements();
+                this.setupPerformanceOptimizations();
+                this.setupAccessibilityFeatures();
+            },
+
+            // Smooth scrolling with easing
+            setupSmoothScrolling: function() {
+                document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                    anchor.addEventListener('click', (e) => {
+                        e.preventDefault();
+                        const target = document.querySelector(anchor.getAttribute('href'));
+                        if (target) {
+                            const headerOffset = 80;
+                            const elementPosition = target.getBoundingClientRect().top;
+                            const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
+
+                            this.smoothScrollTo(offsetPosition, 1000);
+                        }
+                    });
+                });
+            },
+
+            // Custom smooth scroll with easing
+            smoothScrollTo: function(targetPosition, duration) {
+                const startPosition = window.pageYOffset;
+                const distance = targetPosition - startPosition;
+                let startTime = null;
+
+                const animation = (currentTime) => {
+                    if (startTime === null) startTime = currentTime;
+                    const timeElapsed = currentTime - startTime;
+                    const run = this.easeInOutQuart(timeElapsed, startPosition, distance, duration);
+                    window.scrollTo(0, run);
+                    if (timeElapsed < duration) requestAnimationFrame(animation);
+                };
+
+                requestAnimationFrame(animation);
+            },
+
+            // Easing function for smooth animations
+            easeInOutQuart: function(t, b, c, d) {
+                t /= d / 2;
+                if (t < 1) return c / 2 * t * t * t * t + b;
+                t -= 2;
+                return -c / 2 * (t * t * t * t - 2) + b;
+            },
+
+            // Advanced intersection observers
+            setupIntersectionObservers: function() {
+                // Fade in animation observer
+                const fadeObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.style.opacity = '1';
+                            entry.target.style.transform = 'translateY(0)';
+                            entry.target.classList.add('fade-in-active');
+                        }
+                    });
+                }, {
+                    threshold: 0.1,
+                    rootMargin: '0px 0px -50px 0px'
+                });
+
+                // Counter animation observer
+                const counterObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            this.animateCounters(entry.target);
+                        }
+                    });
+                }, { threshold: 0.7 });
+
+                // Scale animation observer
+                const scaleObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            entry.target.style.transform = 'scale(1)';
+                            entry.target.style.opacity = '1';
+                        }
+                    });
+                }, { threshold: 0.3 });
+
+                // Apply observers
+                document.addEventListener('DOMContentLoaded', () => {
+                    // Fade in elements
+                    const fadeElements = document.querySelectorAll(
+                        '.feature-card, .tech-item, .timeline-content, .condition-card, .safety-card'
+                    );
+                    fadeElements.forEach(el => {
+                        el.style.opacity = '0';
+                        el.style.transform = 'translateY(30px)';
+                        el.style.transition = 'all 0.6s cubic-bezier(0.4, 0, 0.2, 1)';
+                        fadeObserver.observe(el);
+                    });
+
+                    // Counter elements
+                    const counterElements = document.querySelectorAll('.stat-item, .science-stat');
+                    counterElements.forEach(el => counterObserver.observe(el));
+
+                    // Scale elements
+                    const scaleElements = document.querySelectorAll('.aligner-mockup, .science-mockup');
+                    scaleElements.forEach(el => {
+                        el.style.transform = 'scale(0.8)';
+                        el.style.opacity = '0';
+                        el.style.transition = 'all 0.8s cubic-bezier(0.4, 0, 0.2, 1)';
+                        scaleObserver.observe(el);
+                    });
+                });
+            },
+
+            // Enhanced counter animations
+            animateCounters: function(container) {
+                const numbers = container.querySelectorAll('.stat-number, .science-stat-number');
+                numbers.forEach(number => {
+                    if (!number.classList.contains('animated')) {
+                        number.classList.add('animated');
+                        const text = number.textContent.trim();
+                        
+                        // Handle different number formats
+                        let targetValue = 0;
+                        let suffix = '';
+                        
+                        if (text.includes('%')) {
+                            targetValue = parseInt(text.replace('%', ''));
+                            suffix = '%';
+                        } else if (text.includes('K+')) {
+                            targetValue = parseInt(text.replace('K+', ''));
+                            suffix = 'K+';
+                        } else if (text.includes('-')) {
+                            const parts = text.split('-');
+                            targetValue = parseInt(parts[1]);
+                            suffix = '';
+                            number.textContent = parts[0] + '-0';
+                        } else if (text.includes('.')) {
+                            targetValue = parseFloat(text);
+                            suffix = '';
+                        } else if (text.includes('g')) {
+                            const parts = text.split('-');
+                            targetValue = parseInt(parts[1].replace('g', ''));
+                            suffix = 'g';
+                            number.textContent = parts[0] + '-0g';
+                        } else if (text.includes('mm')) {
+                            targetValue = parseFloat(text.replace('mm', ''));
+                            suffix = 'mm';
+                        } else {
+                            targetValue = parseInt(text.replace(/[^\d]/g, ''));
+                        }
+
+                        if (targetValue && !isNaN(targetValue)) {
+                            this.animateNumber(number, targetValue, suffix, 2000);
+                        }
+                    }
+                });
+            },
+
+            // Advanced number animation
+            animateNumber: function(element, target, suffix, duration) {
+                let start = 0;
+                const startTime = performance.now();
+                
+                const animate = (currentTime) => {
+                    const elapsed = currentTime - startTime;
+                    const progress = Math.min(elapsed / duration, 1);
+                    const easedProgress = this.easeOutExpo(progress);
+                    
+                    const current = Math.floor(start + (target - start) * easedProgress);
+                    
+                    if (element.textContent.includes('-')) {
+                        const prefix = element.textContent.split('-')[0];
+                        element.textContent = prefix + '-' + current + suffix;
+                    } else {
+                        element.textContent = current + suffix;
+                    }
+                    
+                    if (progress < 1) {
+                        requestAnimationFrame(animate);
+                    } else {
+                        if (element.textContent.includes('-')) {
+                            const prefix = element.textContent.split('-')[0];
+                            element.textContent = prefix + '-' + target + suffix;
+                        } else {
+                            element.textContent = target + suffix;
+                        }
+                    }
+                };
+                
+                requestAnimationFrame(animate);
+            },
+
+            // Easing function for counters
+            easeOutExpo: function(t) {
+                return t === 1 ? 1 : 1 - Math.pow(2, -10 * t);
+            },
+
+            // Advanced parallax effects
+            setupParallaxEffects: function() {
+                let ticking = false;
+                
+                const updateParallax = () => {
+                    const scrolled = window.pageYOffset;
+                    const rate = scrolled * -0.5;
+                    
+                    // Floating circles parallax
+                    const circles = document.querySelectorAll('.floating-circle');
+                    circles.forEach((circle, index) => {
+                        const speed = 0.3 + (index * 0.1);
+                        const yPos = scrolled * speed;
+                        const rotation = scrolled * 0.05;
+                        circle.style.transform = `translate3d(0, ${yPos}px, 0) rotate(${rotation}deg)`;
+                    });
+
+                    // Hero background parallax
+                    const heroSection = document.querySelector('.hero-section');
+                    if (heroSection) {
+                        heroSection.style.backgroundPositionY = `${rate}px`;
+                    }
+
+                    ticking = false;
+                };
+
+                const requestParallaxUpdate = () => {
+                    if (!ticking) {
+                        requestAnimationFrame(updateParallax);
+                        ticking = true;
+                    }
+                };
+
+                window.addEventListener('scroll', requestParallaxUpdate, { passive: true });
+            },
+
+            // Advanced animations and effects
+            setupAdvancedAnimations: function() {
+                // Stagger animation for grids
+                const staggerGrids = document.querySelectorAll('.features-grid, .conditions-grid, .safety-grid');
+                staggerGrids.forEach(grid => {
+                    const items = grid.querySelectorAll('.feature-card, .condition-card, .safety-card');
+                    items.forEach((item, index) => {
+                        item.style.animationDelay = `${index * 0.1}s`;
+                    });
+                });
+
+                // Morphing background shapes
+                this.createMorphingShapes();
+
+                // Text reveal animations
+                this.setupTextReveal();
+            },
+
+            // Create morphing background shapes
+            createMorphingShapes: function() {
+                const sections = document.querySelectorAll('section');
+                sections.forEach((section, index) => {
+                    if (index % 2 === 0) {
+                        const shape = document.createElement('div');
+                        shape.className = 'morphing-shape';
+                        shape.style.cssText = `
+                            position: absolute;
+                            top: ${Math.random() * 100}%;
+                            right: ${Math.random() * 100}%;
+                            width: ${100 + Math.random() * 200}px;
+                            height: ${100 + Math.random() * 200}px;
+                            background: linear-gradient(45deg, rgba(37, 150, 190, 0.1), rgba(255, 255, 255, 0.05));
+                            border-radius: 50%;
+                            filter: blur(40px);
+                            animation: morph ${5 + Math.random() * 5}s ease-in-out infinite;
+                            pointer-events: none;
+                            z-index: 0;
+                        `;
+                        section.style.position = 'relative';
+                        section.appendChild(shape);
+                    }
+                });
+            },
+
+            // Text reveal animations
+            setupTextReveal: function() {
+                const titles = document.querySelectorAll('.section-title');
+                titles.forEach(title => {
+                    const text = title.textContent;
+                    title.innerHTML = text.split('').map(char => 
+                        `<span style="opacity: 0; transform: translateY(20px); transition: all 0.3s ease;">${char}</span>`
+                    ).join('');
+
+                    const observer = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                const spans = entry.target.querySelectorAll('span');
+                                spans.forEach((span, index) => {
+                                    setTimeout(() => {
+                                        span.style.opacity = '1';
+                                        span.style.transform = 'translateY(0)';
+                                    }, index * 50);
+                                });
+                            }
+                        });
+                    }, { threshold: 0.5 });
+
+                    observer.observe(title);
+                });
+            },
+
+            // Interactive elements
+            setupInteractiveElements: function() {
+                // Enhanced card hover effects
+                const cards = document.querySelectorAll(
+                    '.feature-card, .condition-card, .safety-card, .tech-item'
+                );
+                
+                cards.forEach(card => {
+                    // Add ripple effect on click
+                    card.addEventListener('click', (e) => {
+                        this.createRipple(e, card);
+                    });
+
+                    // Enhanced hover with magnetic effect
+                    card.addEventListener('mousemove', (e) => {
+                        const rect = card.getBoundingClientRect();
+                        const x = e.clientX - rect.left - rect.width / 2;
+                        const y = e.clientY - rect.top - rect.height / 2;
+                        
+                        card.style.transform = `
+                            perspective(1000px) 
+                            rotateX(${y / 10}deg) 
+                            rotateY(${x / 10}deg) 
+                            translateZ(10px)
+                        `;
+                    });
+
+                    card.addEventListener('mouseleave', () => {
+                        card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) translateZ(0)';
+                    });
+                });
+
+                // Interactive timeline
+                this.setupInteractiveTimeline();
+            },
+
+            // Create ripple effect
+            createRipple: function(event, element) {
+                const ripple = document.createElement('span');
+                const rect = element.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = event.clientX - rect.left - size / 2;
+                const y = event.clientY - rect.top - size / 2;
+                
+                ripple.style.cssText = `
+                    position: absolute;
+                    width: ${size}px;
+                    height: ${size}px;
+                    left: ${x}px;
+                    top: ${y}px;
+                    background: rgba(37, 150, 190, 0.3);
+                    border-radius: 50%;
+                    transform: scale(0);
+                    animation: ripple 0.6s ease-out;
+                    pointer-events: none;
+                `;
+                
+                element.style.position = 'relative';
+                element.style.overflow = 'hidden';
+                element.appendChild(ripple);
+                
+                setTimeout(() => ripple.remove(), 600);
+            },
+
+            // Interactive timeline
+            setupInteractiveTimeline: function() {
+                const timelineItems = document.querySelectorAll('.timeline-item');
+                const timelineLine = document.querySelector('.timeline-line');
+                
+                if (timelineLine) {
+                    const observer = new IntersectionObserver((entries) => {
+                        entries.forEach(entry => {
+                            if (entry.isIntersecting) {
+                                const index = Array.from(timelineItems).indexOf(entry.target);
+                                const progress = ((index + 1) / timelineItems.length) * 100;
+                                timelineLine.style.background = `linear-gradient(to bottom, #2596be 0%, #2596be ${progress}%, rgba(37, 150, 190, 0.3) ${progress}%, rgba(37, 150, 190, 0.3) 100%)`;
+                            }
+                        });
+                    }, { threshold: 0.5 });
+
+                    timelineItems.forEach(item => observer.observe(item));
+                }
+            },
+
+            // Performance optimizations
+            setupPerformanceOptimizations: function() {
+                // Lazy load images
+                const images = document.querySelectorAll('img[data-src]');
+                const imageObserver = new IntersectionObserver((entries) => {
+                    entries.forEach(entry => {
+                        if (entry.isIntersecting) {
+                            const img = entry.target;
+                            img.src = img.dataset.src;
+                            img.classList.remove('lazy');
+                            imageObserver.unobserve(img);
+                        }
+                    });
+                });
+
+                images.forEach(img => imageObserver.observe(img));
+
+                // Debounce scroll and resize events
+                this.debounceScrollEvents();
+            },
+
+            // Debounce scroll events
+            debounceScrollEvents: function() {
+                let scrollTimeout;
+                window.addEventListener('scroll', () => {
+                    if (scrollTimeout) clearTimeout(scrollTimeout);
+                    scrollTimeout = setTimeout(() => {
+                        // Scroll-based animations here
+                    }, 10);
+                }, { passive: true });
+            },
+
+            // Accessibility features
+            setupAccessibilityFeatures: function() {
+                // Keyboard navigation
+                document.addEventListener('keydown', (e) => {
+                    if (e.key === 'Tab') {
+                        document.body.classList.add('keyboard-navigation');
+                    }
+                });
+
+                document.addEventListener('mousedown', () => {
+                    document.body.classList.remove('keyboard-navigation');
+                });
+
+                // Reduced motion support
+                if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+                    document.documentElement.style.setProperty('--animation-duration', '0.01ms');
+                }
+
+                // High contrast support
+                if (window.matchMedia('(prefers-contrast: high)').matches) {
+                    document.body.classList.add('high-contrast');
+                }
+            }
+        };
+
+        // Additional CSS animations
+        const additionalStyles = `
+            @keyframes morph {
+                0%, 100% { border-radius: 50%; transform: rotate(0deg) scale(1); }
+                33% { border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%; transform: rotate(120deg) scale(1.1); }
+                66% { border-radius: 70% 30% 30% 70% / 70% 70% 30% 30%; transform: rotate(240deg) scale(0.9); }
+            }
+
+            @keyframes ripple {
+                to { transform: scale(2); opacity: 0; }
+            }
+
+            .keyboard-navigation *:focus {
+                outline: 2px solid #2596be !important;
+                outline-offset: 2px !important;
+            }
+
+            .high-contrast {
+                filter: contrast(1.5);
+            }
+
+            @media (prefers-reduced-motion: reduce) {
+                *, *::before, *::after {
+                    animation-duration: 0.01ms !important;
+                    animation-iteration-count: 1 !important;
+                    transition-duration: 0.01ms !important;
+                }
+            }
+        `;
+
+        // Inject additional styles
+        const styleSheet = document.createElement('style');
+        styleSheet.textContent = additionalStyles;
+        document.head.appendChild(styleSheet);
+
+        // Initialize the application
+        document.addEventListener('DOMContentLoaded', () => {
+            DentalAlignersApp.init();
+        });
+
+        // Handle page visibility changes for performance
+        document.addEventListener('visibilitychange', () => {
+            if (document.hidden) {
+                // Pause animations when tab is not active
+                document.body.style.animationPlayState = 'paused';
+            } else {
+                document.body.style.animationPlayState = 'running';
+            }
+        });
+    </script>
+{% endblock%}

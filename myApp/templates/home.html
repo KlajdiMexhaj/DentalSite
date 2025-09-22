@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+{% extends 'base/index.html' %}
+{% block title %} Home {% endblock %}
+{% load static %}
+{% load i18n %}
+{% block content %}
+
+
+<section class="herosectiohome">
+        <div class="herosectiohome-content">
+            <h1 class="herosectiohome-title">{% trans "Your"%} <span class="highlight">{% trans "Beauty"%}</span> {% trans "Our"%} <span class="highlight">{% trans "Experience"%}</span></h1>
+            <p class="herosectiohome-subtitle">DENTAL DESTINATION</p>
+        </div>
+    </section>
+
+
+
+    
+<section class="aboutushome">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">{% trans "About Dental Destination"%}</h2>
+                <p class="section-subtitle">{% trans "Where European Excellence Meets Personalized Care"%}</p>
+            </div>
+
+            <div class="content-grid">
+                <div class="text-content">
+                    <p class="main-description">
+                        {% trans "Dental Destination is a modern dental clinic, specialized in providing advanced dental treatments to local and international patients. Located in the heart of Tirana, we combine professionalism, European quality, and personalized care for every patient who entrusts us with their smile."%}
+                    </p>
+                    
+                    <p class="main-description">
+                        {% trans "Our staff consists of doctors with many years of experience and trained abroad, who use state-of-the-art equipment and technology, guaranteeing safety, efficiency, and excellent aesthetic results."%}
+                    </p>
+
+                    <div class="highlight-box">
+                        <h3 class="highlight-title">{% trans "Our Specializations"%}</h3>
+                        <ul class="services-list">
+                            <li>{% trans "Modern implantology"%}</li>
+                            <li>{% trans "Dental aesthetics (faccettes, whitening)"%}</li>
+                            <li>{% trans "Orthodontics (braces & aligners)"%}</li>
+                            <li>{% trans "Oral surgery and advanced treatments"%}</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="image-section">
+                    <div class="image-grid">
+                        <div class="image-card">
+                            <div class="image-placeholder">🦷</div>
+                        </div>
+                        <div class="image-card">
+                            <div class="image-placeholder">⚕️</div>
+                        </div>
+                        <div class="image-card">
+                            <div class="image-placeholder">✨</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features-section">
+                <div class="feature-card">
+                    <div class="feature-icon">🌍</div>
+                    <h3 class="feature-title">{% trans "International Standards"%}</h3>
+                    <p class="feature-description">{% trans "European-trained doctors using state-of-the-art equipment and technology for world-class dental care."%}</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3 class="feature-title">{% trans "Premium Experience"%}</h3>
+                    <p class="feature-description">{% trans "Personalized care with focus on safety, efficiency, and excellent aesthetic results for every patient."%}</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">📍</div>
+                    <h3 class="feature-title">{% trans "Prime Location"%}</h3>
+                    <p class="feature-description">{% trans "Conveniently located in the heart of Tirana, easily accessible for both local and international patients."%}</p>
+                </div>
+            </div>
+
+            <div class="international-services">
+                <h3 class="international-title">{% trans "For International Patients"%}</h3>
+                <ul class="international-list">
+                    <li>{% trans "Free online consultation"%}</li>
+                    <li>{% trans "Accommodation in 4/5 star hotels"%}</li>
+                    <li>{% trans "VIP transportation and personal translator"%}</li>
+                    <li>{% trans "Fast and safe treatment in just a few days"%}</li>
+                </ul>
+            </div>
+
+            <div style="text-align: center; margin-top: 50px; padding: 40px; background: rgba(37, 150, 190, 0.1); border-radius: 20px; backdrop-filter: blur(10px);">
+                <h3 style="color: #2596be; font-size: 1.5rem; margin-bottom: 15px;">{% trans "More Than a Clinic"%}</h3>
+                <p style="color: #ffffff; font-size: 1.2rem; font-weight: 300;">{% trans "Dental Destination is a destination for health and smiles!"%}</p>
+            </div>
+        </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+     <section class="sectionhome">
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        <div class="floating-element"></div>
+        
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">{% trans "Transform Your Smile"%}</h2>
+                <div class="accent-line"></div>
+                <p class="section-subtitle">{% trans "Discover our premium dental services designed to give you the perfect smile you've always dreamed of"%}</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🦷</div>
+                    <h3 class="service-title">All on 6</h3>
+                    <p class="service-description">{% trans "Complete oral rehabilitation with 6 strategically placed implants for maximum stability and comfort."%}</p>
+                    <ul class="service-features">
+                        <li>{% trans "Full arch restoration"%}</li>
+                        <li>{% trans "Superior stability"%}</li>
+                        <li>{% trans "Natural-looking results"%}</li>
+                        <li>{% trans "Long-lasting solution"%}</li>
+                    </ul>
+                    <a href="{% url 'allon6' %}"><button class="cta-button">{% trans "Learn More"%}</button></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">✨</div>
+                    <h3 class="service-title">{% trans "All on 4"%}</h3>
+                    <p class="service-description">{% trans "Revolutionary technique using 4 dental implants to support a full arch of replacement teeth."%}</p>
+                    <ul class="service-features">
+                        <li>{% trans "Immediate results"%}</li>
+                        <li>{% trans "Cost-effective solution"%}</li>
+                        <li>{% trans "Minimal surgery required"%}</li>
+                        <li>{% trans "Quick recovery time"%}</li>
+                    </ul>
+                    <a href="{% url 'allon4' %}"><button class="cta-button">{% trans "Learn More"%}</button></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">🌟</div>
+                    <h3 class="service-title">{% trans "Hollywood Smile"%}</h3>
+                    <p class="service-description">{% trans "Achieve that perfect celebrity smile with our comprehensive cosmetic dentistry treatments."%}</p>
+                    <ul class="service-features">
+                        <li>{% trans "Porcelain veneers"%}</li>
+                        <li>{% trans "Teeth whitening"%}</li>
+                        <li>{% trans "Perfect alignment"%}</li>
+                        <li>{% trans "Celebrity-grade results"%}</li>
+                    </ul>
+                    <a href="{% url 'hollywoodsmile' %}"><button class="cta-button">{% trans "Learn More"%}</button></a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">📐</div>
+                    <h3 class="service-title">{% trans "Dental Aligners"%}</h3>
+                    <p class="service-description">{% trans "Invisible, comfortable aligners that gradually straighten your teeth without traditional braces."%}</p>
+                    <ul class="service-features">
+                        <li>{% trans "Nearly invisible"%}</li>
+                        <li>{% trans "Removable convenience"%}</li>
+                        <li>{% trans "Comfortable treatment"%}</li>
+                        <li>{% trans "Predictable results"%}</li>
+                    </ul>
+                    <a href="{% url 'dentalaligners' %}"><button class="cta-button">{% trans "Learn More"%}</button></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+<section class="turizmundental">
+    <!-- Simple Header -->
+    <div class="turizmundental-header">
+        <h1 class="turizmundental-main-title">{% trans "Discover Dental Tourism in Albania with Dental Destination"%} ✨</h1>
+        <p class="turizmundental-subtitle">{% trans "Premium Smiles. Unforgettable Experience."%}</p>
+        <div class="turizmundental-intro">
+            {% trans "Albania is quickly becoming one of Europe's top dental tourism destinations — offering world-class dental care at a fraction of the cost you'd find elsewhere. Nestled in the heart of the Balkans and bordered by the stunning Adriatic and Ionian Seas, Albania combines high-quality medical services with breathtaking natural beauty and rich culture."%}
+            <br><br>
+            {% trans "At"%} <strong>Dental Destination</strong>, {% trans "we provide not just exceptional dental care, but a full VIP experience from the moment you land."%}
+        </div>
+    </div>
+
+    <div class="turizmundental-container">
+        <!-- Main Content: Image + Services Side by Side -->
+        <div class="turizmundental-main-section">
+            <div class="turizmundental-image-side">
+                <div class="turizmundental-hero-image">
+                    <div class="turizmundental-image-badge">{% trans "Save up to 70%"%}</div>
+                </div>
+            </div>
+
+            <div class="turizmundental-content-side">
+                <div class="turizmundental-services">
+                    <h2 class="turizmundental-section-heading">💎 {% trans "What We Offer:"%}</h2>
+                    
+                    <div class="turizmundental-service-item">
+                        <h3 class="turizmundental-service-title">
+                            <span class="turizmundental-check-icon">✅</span>
+                            {% trans "Advanced Dental Services"%}
+                        </h3>
+                        <p class="turizmundental-service-desc">{% trans "From implants and veneers to cosmetic and restorative treatments, our expert dentists use the latest technology and techniques to give you the smile you've always dreamed of."%}</p>
+                    </div>
+
+                    <div class="turizmundental-service-item">
+                        <h3 class="turizmundental-service-title">
+                            <span class="turizmundental-check-icon">✅</span>
+                            {% trans "5-Star Hotel Accommodation"%}
+                        </h3>
+                        <p class="turizmundental-service-desc">{% trans "Enjoy a relaxing stay in a luxury 5-star hotel included in your dental package. We ensure your comfort and recovery happen in the best environment possible."%}</p>
+                    </div>
+
+                    <div class="turizmundental-service-item">
+                        <h3 class="turizmundental-service-title">
+                            <span class="turizmundental-check-icon">✅</span>
+                            {% trans "VIP Airport Transfers & Taxi Service"%}
+                        </h3>
+                        <p class="turizmundental-service-desc">{% trans "From airport pick-up to clinic visits and sightseeing, our private VIP transfer service is at your disposal — clean, safe, and punctual."%}</p>
+                    </div>
+
+                    <div class="turizmundental-service-item">
+                        <h3 class="turizmundental-service-title">
+                            <span class="turizmundental-check-icon">✅</span>
+                            {% trans "Personalized Treatment Plans"%}
+                        </h3>
+                        <p class="turizmundental-service-desc">{% trans "Every patient is unique. That's why our specialists create customized treatment plans after thorough consultation — with zero hidden fees or surprises."%}</p>
+                    </div>
+
+                    <div class="turizmundental-service-item">
+                        <h3 class="turizmundental-service-title">
+                            <span class="turizmundental-check-icon">✅</span>
+                            {% trans "English-Speaking Staff"%}
+                        </h3>
+                        <p class="turizmundental-service-desc">{% trans "Our entire team speaks fluent English to make your experience smooth, clear, and stress-free."%}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Section -->
+        <div class="turizmundental-stats">
+            <div class="turizmundental-stat">
+                <span class="turizmundental-stat-number">70%</span>
+                <span class="turizmundental-stat-label">{% trans "Cost Savings"%}</span>
+            </div>
+            <div class="turizmundental-stat">
+                <span class="turizmundental-stat-number">5★</span>
+                <span class="turizmundental-stat-label">{% trans "Hotel Quality"%}</span>
+            </div>
+            <div class="turizmundental-stat">
+                <span class="turizmundental-stat-number">100%</span>
+                <span class="turizmundental-stat-label">English Support</span>
+            </div>
+        </div>
+
+        <!-- Why Albania -->
+        <div class="turizmundental-why-section">
+            <h2 class="turizmundental-section-heading">🌍 {% trans "Why Choose Albania?"%}</h2>
+            <div class="turizmundental-benefits-simple">
+                <div class="turizmundental-benefit-simple">
+                    <p class="turizmundental-benefit-text">{% trans "Save up to"%} <strong>70%</strong> {% trans "compared to prices in Western Europe or the U.S."%}</p>
+                </div>
+                <div class="turizmundental-benefit-simple">
+                    <p class="turizmundental-benefit-text">{% trans "No long waiting lists – immediate appointments available"%}</p>
+                </div>
+                <div class="turizmundental-benefit-simple">
+                    <p class="turizmundental-benefit-text">{% trans "Explore historic cities, crystal-clear beaches, and authentic Albanian cuisine while you heal"%}</p>
+                </div>
+                <div class="turizmundental-benefit-simple">
+                    <p class="turizmundental-benefit-text">{% trans "Warm hospitality and professional care throughout your stay"%}</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Call to Action -->
+
+    </div>
+</section>
+
+    
+
+
+ <section class="contactushome">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">{% trans "Contact Us"%}</h2>
+                <p class="section-subtitle">{% trans "Get in touch with our team. We're here to help and answer any questions you might have."%}</p>
+            </div>
+            
+            <div class="contact-grid">
+                <!-- Contact Information -->
+                <div class="contact-info">
+                    <div class="info-card">
+                        <span class="info-icon">📞</span>
+                        <h3 class="info-title">{% trans "Phone"%}</h3>
+                        <p class="info-content">
+                            <a href="tel:+355694869582">+355 69 486 9582 </a>
+                        </p>
+                    </div>
+                    
+                    
+                    
+                    <div class="info-card">
+                        <span class="info-icon">🕒</span>
+                        <h3 class="info-title">Hours</h3>
+                        <p class="info-content">
+                            Mon - Fri: 9:00 AM - 6:00 PM<br>
+                            Weekend: By appointment
+                        </p>
+                    </div>
+
+
+                </div>
+                
+                <!-- Contact Form -->
+                <div class="form-container">
+                    <h3 class="form-title">{% trans "Send us a message"%}</h3>
+                    <p class="form-subtitle">{% trans "Fill out the form below and we'll get back to you within 24 hours."%}</p>
+                    
+                    <div class="success-message" id="successMessage">
+                        ✅ {% trans "Thank you! Your message has been sent successfully."%}
+                    </div>
+                    
+                    <form id="contactForm" method="POST">
+                        {% csrf_token %}
+                            <div class="form-group">
+                                <label class="form-label" for="firstName">Your Full  Name*</label>
+                                <input type="text" id="firstName" name="full_name" class="form-input" placeholder="John Doe" required>
+                            </div>
+                            
+                            
+                       
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label class="form-label" for="email">{% trans "Email Address *"%}</label>
+                                <input type="email" id="email" name="email" class="form-input" placeholder="john@example.com" required>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label class="form-label" for="phone">{% trans "Phone Number"%}</label>
+                                <input type="tel" id="phone" name="phone_number" class="form-input" placeholder="+1 (555) 000-0000">
+                            </div>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="form-label" for="message">{% trans "Message *"%}</label>
+                            <textarea id="message" name="message" class="form-textarea" placeholder="{% trans 'How can we help you? Please describe your project or inquiry...'%}" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn" id="submitBtn">{% trans "Send Message"%}</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+{% endblock%}

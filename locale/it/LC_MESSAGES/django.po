@@ -1,0 +1,2542 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2025-08-07 20:12+0200\n"
+"PO-Revision-Date: 2025-08-07 20:20+0000\n"
+"Last-Translator:   <>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Translated-Using: django-rosetta 0.10.2\n"
+
+#: .\myApp\templates\aboutus.html:19
+msgid "Your Journey to the Perfect Smile"
+msgstr "Il tuo viaggio verso il sorriso perfetto"
+
+#: .\myApp\templates\aboutus.html:21
+msgid ""
+"\n"
+"                    A modern dental clinic in the heart of Tirana, combining European quality with personalized care. \n"
+"                    We specialize in advanced dental treatments for local and international patients.\n"
+"                    "
+msgstr ""
+"\n"
+"Una moderna clinica odontoiatrica nel cuore di Tirana, che unisce la qualità europea a un'assistenza personalizzata.\n"
+"Siamo specializzati in trattamenti odontoiatrici avanzati per pazienti locali e internazionali."
+
+#: .\myApp\templates\aboutus.html:37 .\myApp\templates\base\footer.html:39
+#: .\myApp\templates\base\header.html:14 .\myApp\templates\base\header.html:46
+msgid "About"
+msgstr "Chi siamo"
+
+#: .\myApp\templates\aboutus.html:39
+msgid ""
+"\n"
+"                    Dental Destination is more than a clinic – it is a destination for health and smiles! Located in the heart of Tirana, \n"
+"                    we combine professionalism, European quality, and personalized care for every patient who entrusts us with their smile.\n"
+"                    "
+msgstr ""
+"\n"
+"Dental Destination è più di una clinica: è una destinazione per la salute e il sorriso! Situato nel cuore di Tirana,\n"
+"uniamo professionalità, qualità europea e cure personalizzate per ogni paziente che ci affida il proprio sorriso."
+
+#: .\myApp\templates\aboutus.html:45
+msgid ""
+"\n"
+"                    Our staff consists of doctors with many years of experience and trained abroad, who use state-of-the-art equipment \n"
+"                    and technology, guaranteeing safety, efficiency and excellent aesthetic results. We believe that every patient deserves \n"
+"                    the highest standard of dental care, delivered with compassion and expertise.\n"
+"                    "
+msgstr ""
+"\n"
+"Il nostro staff è composto da medici con pluriennale esperienza e formazione all'estero, che utilizzano attrezzature e tecnologie all'avanguardia, garantendo sicurezza, efficienza e risultati estetici eccellenti. Crediamo che ogni paziente meriti\n"
+"i più alti standard di cure odontoiatriche, fornite con compassione e competenza."
+
+#: .\myApp\templates\aboutus.html:55 .\myApp\templates\home.html:37
+msgid "Our Specializations"
+msgstr "Le nostre specializzazioni"
+
+#: .\myApp\templates\aboutus.html:59
+msgid "Modern Implantology"
+msgstr "Implantologia moderna"
+
+#: .\myApp\templates\aboutus.html:61
+msgid ""
+"Advanced dental implant procedures using cutting-edge technology for "
+"permanent, natural-looking tooth replacement."
+msgstr ""
+"Procedure avanzate di implantologia dentale che utilizzano tecnologie "
+"all'avanguardia per la sostituzione permanente e naturale dei denti."
+
+#: .\myApp\templates\aboutus.html:67
+msgid "Dental Aesthetics"
+msgstr "Estetica dentale"
+
+#: .\myApp\templates\aboutus.html:69
+msgid ""
+"Transform your smile with veneers, professional whitening, and cosmetic "
+"treatments for stunning results."
+msgstr ""
+"Trasforma il tuo sorriso con faccette, sbiancamento professionale e "
+"trattamenti estetici per risultati sorprendenti."
+
+#: .\myApp\templates\aboutus.html:77
+msgid ""
+"Traditional braces and modern aligners to straighten teeth and perfect your "
+"bite alignment."
+msgstr ""
+"Apparecchi tradizionali e allineatori moderni per raddrizzare i denti e "
+"perfezionare l'allineamento del morso."
+
+#: .\myApp\templates\aboutus.html:83
+msgid "Oral Surgery"
+msgstr "Chirurgia orale"
+
+#: .\myApp\templates\aboutus.html:85
+msgid ""
+"Advanced surgical procedures and treatments performed with precision and "
+"care by our expert surgeons."
+msgstr ""
+"Procedure e trattamenti chirurgici avanzati eseguiti con precisione e cura "
+"dai nostri chirurghi esperti."
+
+#: .\myApp\templates\aboutus.html:93 .\myApp\templates\home.html:83
+msgid "For International Patients"
+msgstr "Per pazienti internazionali"
+
+#: .\myApp\templates\aboutus.html:95
+msgid ""
+"We welcome patients from around the world and provide comprehensive services"
+" to make your dental journey seamless and comfortable."
+msgstr ""
+"Accogliamo pazienti da tutto il mondo e offriamo servizi completi per "
+"rendere il vostro percorso dentistico semplice e confortevole."
+
+#: .\myApp\templates\aboutus.html:101
+msgid "Free Online Consultation"
+msgstr "Consulenza online gratuita"
+
+#: .\myApp\templates\aboutus.html:106
+msgid "Star Hotel Accommodation"
+msgstr "Sistemazione in hotel a stelle"
+
+#: .\myApp\templates\aboutus.html:111
+msgid "VIP Transportation Service"
+msgstr "Servizio di trasporto VIP"
+
+#: .\myApp\templates\aboutus.html:116
+msgid "Personal Translator Available"
+msgstr "Traduttore personale disponibile"
+
+#: .\myApp\templates\aboutus.html:121
+msgid "Fast & Safe Treatment"
+msgstr "Trattamento rapido e sicuro"
+
+#: .\myApp\templates\aboutus.html:126
+msgid "Complete Treatment in Days"
+msgstr "Trattamento completo in pochi giorni"
+
+#: .\myApp\templates\aboutus.html:133
+msgid "Our Achievements"
+msgstr "I nostri risultati"
+
+#: .\myApp\templates\aboutus.html:137
+msgid "Happy Patients"
+msgstr "Pazienti felici"
+
+#: .\myApp\templates\aboutus.html:142
+msgid "Years Experience"
+msgstr "Anni di esperienza"
+
+#: .\myApp\templates\aboutus.html:147
+msgid "Countries Served"
+msgstr "Paesi serviti"
+
+#: .\myApp\templates\aboutus.html:152
+#, python-format
+msgid "Success Rate %%"
+msgstr "Tasso di successo %"
+
+#: .\myApp\templates\aboutus.html:159
+msgid "Why Choose Dental Destination?"
+msgstr "Perché scegliere Dental Destination?"
+
+#: .\myApp\templates\aboutus.html:163
+msgid "Internationally Trained Doctors"
+msgstr "Medici formati a livello internazionale"
+
+#: .\myApp\templates\aboutus.html:168
+msgid "State-of-the-Art Equipment"
+msgstr "Attrezzature all'avanguardia"
+
+#: .\myApp\templates\aboutus.html:173
+msgid "European Quality Standards"
+msgstr "Standard di qualità europei"
+
+#: .\myApp\templates\aboutus.html:178
+#, python-format
+msgid "100%% Safety Guaranteed"
+msgstr "Sicurezza garantita al 100%"
+
+#: .\myApp\templates\aboutus.html:183
+msgid "Premium Aesthetic Results"
+msgstr "Risultati estetici premium"
+
+#: .\myApp\templates\aboutus.html:188
+msgid "Personalized Patient Care"
+msgstr "Assistenza personalizzata al paziente"
+
+#: .\myApp\templates\aboutus.html:195 .\myApp\templates\allon4.html:182
+#: .\myApp\templates\allon6.html:322
+msgid "Ready to Transform Your Smile?"
+msgstr "Pronto a trasformare il tuo sorriso?"
+
+#: .\myApp\templates\aboutus.html:200
+msgid "Book Free Consultation"
+msgstr "Prenota una consulenza gratuita"
+
+#: .\myApp\templates\allon4.html:17
+msgid "Transform Your Smile in Just One Day"
+msgstr "Pronto a trasformare il tuo sorriso?"
+
+#: .\myApp\templates\allon4.html:18
+msgid "All-on-4 Dental Implants"
+msgstr "Impianti dentali All-on-6"
+
+#: .\myApp\templates\allon4.html:19
+msgid ""
+"Revolutionary dental implant technology that replaces a full arch of teeth "
+"with just four strategically placed implants. Get your confidence back with "
+"a permanent, natural-looking smile that lasts a lifetime."
+msgstr ""
+"Tecnologia implantare rivoluzionaria che sostituisce un'arcata dentale "
+"completa con soli quattro impianti posizionati strategicamente. Ritrova la "
+"tua sicurezza con un sorriso permanente e naturale che dura tutta la vita."
+
+#: .\myApp\templates\allon4.html:21
+msgid "Free Consultation"
+msgstr "Prenota una consulenza gratuita"
+
+#: .\myApp\templates\allon4.html:22 .\myApp\templates\home.html:131
+#: .\myApp\templates\home.html:144 .\myApp\templates\home.html:157
+#: .\myApp\templates\home.html:170
+msgid "Learn More"
+msgstr "Saperne di più"
+
+#: .\myApp\templates\allon4.html:38
+msgid "Why Choose All-on-4?"
+msgstr "Perché scegliere Dental Destination?"
+
+#: .\myApp\templates\allon4.html:39
+msgid ""
+"Experience the life-changing benefits of our advanced All-on-4 dental "
+"implant system"
+msgstr ""
+"Scopri i benefici che cambieranno la tua vita con il nostro avanzato sistema"
+" di impianti dentali All-on-4"
+
+#: .\myApp\templates\allon4.html:44
+msgid "Same Day Results"
+msgstr "Risultati in giornata"
+
+#: .\myApp\templates\allon4.html:45
+msgid ""
+"Walk in with missing teeth and leave the same day with a beautiful, "
+"functional smile. Our streamlined process eliminates the need for multiple "
+"appointments over months."
+msgstr ""
+"Entra con denti mancanti e torna in giornata con un sorriso splendido e "
+"funzionale. Il nostro processo semplificato elimina la necessità di "
+"appuntamenti multipli nell'arco di mesi."
+
+#: .\myApp\templates\allon4.html:49
+msgid "Natural Look & Feel"
+msgstr "Aspetto e sensazione naturali"
+
+#: .\myApp\templates\allon4.html:50
+msgid ""
+"Custom-crafted teeth that look, feel, and function just like your natural "
+"teeth. Eat your favorite foods and smile with complete confidence."
+msgstr ""
+"Denti realizzati su misura che hanno l'aspetto, la consistenza e la "
+"funzionalità dei tuoi denti naturali. Mangia i tuoi cibi preferiti e sorridi"
+" in tutta sicurezza."
+
+#: .\myApp\templates\allon4.html:54
+msgid "Minimally Invasive"
+msgstr "Minimamente invasivo"
+
+#: .\myApp\templates\allon4.html:55
+msgid ""
+"Only four implants needed per arch, reducing surgical time and promoting "
+"faster healing compared to traditional implant methods."
+msgstr ""
+"Sono necessari solo quattro impianti per arcata, riducendo i tempi "
+"chirurgici e favorendo una guarigione più rapida rispetto ai metodi "
+"implantari tradizionali."
+
+#: .\myApp\templates\allon4.html:59
+msgid "Cost-Effective"
+msgstr "Conveniente"
+
+#: .\myApp\templates\allon4.html:60
+msgid ""
+"More affordable than individual implants for each tooth. Get a full arch "
+"restoration at a fraction of the cost of traditional methods."
+msgstr ""
+"Più conveniente degli impianti singoli per ogni dente. Ottieni un restauro "
+"completo dell'arcata a una frazione del costo dei metodi tradizionali."
+
+#: .\myApp\templates\allon4.html:64
+msgid "Proven Success"
+msgstr "Successo comprovato"
+
+#: .\myApp\templates\allon4.html:65
+#, python-format
+msgid ""
+"Over 95%% success rate with decades of clinical research backing the All-"
+"on-4 technique. FDA approved and trusted by dental professionals worldwide."
+msgstr ""
+"Tasso di successo superiore al 95%, con decenni di ricerca clinica a "
+"supporto della tecnica All-on-4. Approvata dalla FDA e apprezzata dai "
+"professionisti del settore odontoiatrico in tutto il mondo."
+
+#: .\myApp\templates\allon4.html:69
+msgid "Lifetime Solution"
+msgstr "Soluzione a vita"
+
+#: .\myApp\templates\allon4.html:70
+msgid ""
+"Permanent, fixed teeth that won't slip or fall out. No more denture "
+"adhesives or embarrassing moments – just secure, stable teeth."
+msgstr ""
+"Denti fissi e permanenti che non scivolano né cadono. Niente più adesivi per"
+" protesi o momenti imbarazzanti: solo denti sicuri e stabili."
+
+#: .\myApp\templates\allon4.html:80
+msgid "The All-on-4 Process"
+msgstr "Il processo All-on-4"
+
+#: .\myApp\templates\allon4.html:81
+msgid "Your journey to a new smile in just a few simple steps"
+msgstr "Il tuo viaggio verso un nuovo sorriso in pochi semplici passaggi"
+
+#: .\myApp\templates\allon4.html:86
+msgid "Initial Consultation"
+msgstr "Consulenza online gratuita"
+
+#: .\myApp\templates\allon4.html:87
+msgid ""
+"Comprehensive examination including 3D imaging and digital scans. We'll "
+"assess your oral health, discuss your goals, and create a personalized "
+"treatment plan."
+msgstr ""
+"Esame completo che include imaging 3D e scansioni digitali. Valuteremo la "
+"tua salute orale, discuteremo i tuoi obiettivi e creeremo un piano di "
+"trattamento personalizzato."
+
+#: .\myApp\templates\allon4.html:91
+msgid "Treatment Planning"
+msgstr "Pianificazione del trattamento"
+
+#: .\myApp\templates\allon4.html:92
+msgid ""
+"Using advanced computer modeling, we plan the exact placement of your "
+"implants for optimal support and aesthetics. Your temporary teeth are pre-"
+"fabricated."
+msgstr ""
+"Utilizzando la modellazione computerizzata avanzata, pianifichiamo il "
+"posizionamento esatto dei tuoi impianti per un supporto e un'estetica "
+"ottimali. I tuoi denti provvisori sono prefabbricati."
+
+#: .\myApp\templates\allon4.html:96
+msgid "Surgery Day"
+msgstr "Chirurgia orale"
+
+#: .\myApp\templates\allon4.html:97
+msgid ""
+"Four implants are strategically placed in areas of maximum bone density. "
+"Temporary teeth are attached immediately, so you leave with a functional "
+"smile."
+msgstr ""
+"Quattro impianti vengono posizionati strategicamente nelle aree di massima "
+"densità ossea. I denti provvisori vengono applicati immediatamente, per un "
+"sorriso funzionale."
+
+#: .\myApp\templates\allon4.html:101
+msgid "Healing Period"
+msgstr "Periodo di guarigione"
+
+#: .\myApp\templates\allon4.html:102
+msgid ""
+"Over 3-6 months, your implants integrate with your jawbone. During this "
+"time, you'll wear your temporary teeth and follow our care instructions."
+msgstr ""
+"Nel giro di 3-6 mesi, gli impianti si integreranno con l'osso mascellare. "
+"Durante questo periodo, indosserai i denti provvisori e seguirai le nostre "
+"istruzioni per la cura."
+
+#: .\myApp\templates\allon4.html:106 .\myApp\templates\allon6.html:117
+#: .\myApp\templates\hollywoodsmile.html:93
+msgid "Final Restoration"
+msgstr "Restauro finale"
+
+#: .\myApp\templates\allon4.html:107
+msgid ""
+"Once healing is complete, we'll place your permanent, custom-crafted teeth. "
+"Made from high-quality materials, designed to last a lifetime."
+msgstr ""
+"Una volta completata la guarigione, applicheremo i tuoi denti permanenti, "
+"realizzati su misura. Realizzati con materiali di alta qualità, progettati "
+"per durare una vita."
+
+#: .\myApp\templates\allon4.html:117 .\myApp\templates\allon6.html:182
+msgid "Frequently Asked Questions"
+msgstr "Domande frequenti"
+
+#: .\myApp\templates\allon4.html:118
+msgid ""
+"Get answers to the most common questions about All-on-4 dental implants"
+msgstr ""
+"Ottieni le risposte alle domande più frequenti sugli impianti dentali All-"
+"on-4"
+
+#: .\myApp\templates\allon4.html:123
+msgid "How long do All-on-4 implants last?"
+msgstr "Quanto durano gli impianti All-on-4?"
+
+#: .\myApp\templates\allon4.html:127
+msgid ""
+"With proper care and maintenance, All-on-4 implants can last 20-25 years or "
+"even a lifetime. The implants themselves are made of titanium and integrate "
+"permanently with your jawbone, while the prosthetic teeth may need "
+"replacement after 10-15 years depending on wear."
+msgstr ""
+"Con la giusta cura e manutenzione, gli impianti All-on-4 possono durare "
+"20-25 anni o addirittura una vita. Gli impianti stessi sono realizzati in "
+"titanio e si integrano permanentemente con l'osso mascellare, mentre i denti"
+" protesici potrebbero dover essere sostituiti dopo 10-15 anni, a seconda "
+"dell'usura."
+
+#: .\myApp\templates\allon4.html:132
+msgid "Is the All-on-4 procedure painful?"
+msgstr "La procedura All-on-4 è dolorosa?"
+
+#: .\myApp\templates\allon4.html:136
+msgid ""
+"The procedure is performed under local anesthesia and sedation options are "
+"available for your comfort. Most patients report minimal discomfort, and any"
+" post-operative pain is typically manageable with prescribed pain medication"
+" for just a few days."
+msgstr ""
+"La procedura viene eseguita in anestesia locale e sono disponibili opzioni "
+"di sedazione per il vostro comfort. La maggior parte dei pazienti riferisce "
+"un disagio minimo e il dolore postoperatorio è generalmente gestibile con i "
+"farmaci antidolorifici prescritti per pochi giorni."
+
+#: .\myApp\templates\allon4.html:141
+msgid "Am I a candidate for All-on-4?"
+msgstr "Sono un candidato per All-on-4?"
+
+#: .\myApp\templates\allon4.html:145
+msgid ""
+"Most people who have lost most or all of their teeth are candidates for All-"
+"on-4. Even patients with significant bone loss can often receive All-on-4 "
+"implants due to the angled placement technique that maximizes use of "
+"available bone."
+msgstr ""
+"La maggior parte delle persone che hanno perso la maggior parte o tutti i "
+"denti sono candidate per la tecnica All-on-4. Anche i pazienti con una "
+"significativa perdita ossea possono spesso ricevere impianti All-on-4 grazie"
+" alla tecnica di posizionamento angolato che massimizza l'utilizzo dell'osso"
+" disponibile."
+
+#: .\myApp\templates\allon4.html:150
+msgid "What can I eat with All-on-4 implants?"
+msgstr "Cosa posso mangiare con gli impianti All-on-4?"
+
+#: .\myApp\templates\allon4.html:154
+#, python-format
+msgid ""
+"After the initial healing period, you can eat virtually anything you want! "
+"All-on-4 implants restore about 90%% of your natural chewing power, allowing"
+" you to enjoy steaks, apples, corn on the cob, and other foods you may have "
+"avoided with dentures."
+msgstr ""
+"Dopo il periodo di guarigione iniziale, puoi mangiare praticamente tutto ciò"
+" che desideri! Gli impianti All-on-4 ripristinano circa il 90% della tua "
+"naturale capacità masticatoria, permettendoti di gustare bistecche, mele, "
+"pannocchie e altri alimenti che potresti aver evitato con la dentiera."
+
+#: .\myApp\templates\allon4.html:159
+msgid "How much do All-on-4 implants cost?"
+msgstr "Quanto costano gli impianti All-on-4?"
+
+#: .\myApp\templates\allon4.html:163
+msgid ""
+"The cost varies depending on your specific needs and location, but All-on-4 "
+"is typically more cost-effective than individual implants for each tooth. "
+"Many patients find it's a worthwhile investment in their quality of life. We"
+" offer financing options to make treatment more accessible."
+msgstr ""
+"Il costo varia a seconda delle esigenze specifiche e della posizione, ma "
+"All-on-4 è in genere più conveniente rispetto agli impianti singoli per ogni"
+" dente. Molti pazienti lo trovano un investimento utile per la loro qualità "
+"di vita. Offriamo opzioni di finanziamento per rendere il trattamento più "
+"accessibile."
+
+#: .\myApp\templates\allon4.html:168
+msgid "How do I care for All-on-4 implants?"
+msgstr "Come posso prendermi cura degli impianti All-on-4?"
+
+#: .\myApp\templates\allon4.html:172
+msgid ""
+"Care is similar to natural teeth – brush twice daily, floss regularly, and "
+"visit your dentist for check-ups. Special floss threaders or water flossers "
+"may be recommended to clean around the implants effectively."
+msgstr ""
+"La cura è simile a quella dei denti naturali: spazzolare i denti due volte "
+"al giorno, usare regolarmente il filo interdentale e sottoporsi a controlli "
+"dal dentista. Potrebbero essere consigliati appositi passafilo o idropulsori"
+" per pulire efficacemente la zona intorno agli impianti."
+
+#: .\myApp\templates\allon4.html:183
+msgid ""
+"Take the first step towards a confident, beautiful smile. Schedule your free"
+" consultation today and discover if All-on-4 dental implants are right for "
+"you."
+msgstr ""
+"Fai il primo passo verso un sorriso sicuro e bello. Prenota oggi stesso la "
+"tua consulenza gratuita e scopri se gli impianti dentali All-on-4 sono "
+"adatti a te."
+
+#: .\myApp\templates\allon4.html:189
+msgid "Schedule Online"
+msgstr "Pianifica online"
+
+#: .\myApp\templates\allon6.html:16
+msgid "All-on-6 Dental Implants"
+msgstr "Impianti dentali All-on-6"
+
+#: .\myApp\templates\allon6.html:17
+msgid "Revolutionary Full-Mouth Restoration"
+msgstr "Restauro finale"
+
+#: .\myApp\templates\allon6.html:18
+msgid ""
+"Transform your smile in just one day with our advanced All-on-6 implant "
+"technology. Get a complete set of permanent, natural-looking teeth that "
+"function just like your original teeth."
+msgstr ""
+"Trasforma il tuo sorriso in un solo giorno con la nostra avanzata tecnologia"
+" implantare All-on-6. Ottieni una dentatura permanente completa, "
+"dall'aspetto naturale e con la stessa funzionalità dei tuoi denti originali."
+
+#: .\myApp\templates\allon6.html:19
+msgid "Schedule Free Consultation"
+msgstr "Prenota una consulenza gratuita"
+
+#: .\myApp\templates\allon6.html:30
+msgid "Why Choose All-on-6?"
+msgstr "Perché scegliere Dental Destination?"
+
+#: .\myApp\templates\allon6.html:31
+msgid ""
+"Discover the life-changing benefits of our advanced All-on-6 dental implant "
+"system"
+msgstr ""
+"Scopri i benefici che cambieranno la tua vita con il nostro avanzato sistema"
+" di impianti dentali All-on-4"
+
+#: .\myApp\templates\allon6.html:36
+msgid "Same-Day Results"
+msgstr "Risultati in giornata"
+
+#: .\myApp\templates\allon6.html:37
+msgid ""
+"Walk in with missing or damaged teeth and leave the same day with a "
+"beautiful, functional smile. Our streamlined process eliminates multiple "
+"visits and lengthy waiting periods."
+msgstr ""
+"Entra con denti mancanti e torna in giornata con un sorriso splendido e "
+"funzionale. Il nostro processo semplificato elimina la necessità di "
+"appuntamenti multipli nell'arco di mesi."
+
+#: .\myApp\templates\allon6.html:42
+msgid "Superior Stability"
+msgstr "Stabilità superiore"
+
+#: .\myApp\templates\allon6.html:43
+msgid ""
+"Six strategically placed implants provide exceptional stability and support "
+"for your new teeth, allowing you to eat, speak, and smile with complete "
+"confidence."
+msgstr ""
+"Sei impianti posizionati strategicamente garantiscono stabilità e supporto "
+"eccezionali ai tuoi nuovi denti, consentendoti di mangiare, parlare e "
+"sorridere in totale sicurezza."
+
+#: .\myApp\templates\allon6.html:48 .\myApp\templates\hollywoodsmile.html:37
+msgid "Advanced Technology"
+msgstr "Tecnologia avanzata"
+
+#: .\myApp\templates\allon6.html:49
+msgid ""
+"We use cutting-edge 3D imaging and computer-guided placement to ensure "
+"precise implant positioning and optimal results every time."
+msgstr ""
+"Utilizziamo tecniche di imaging 3D all'avanguardia e posizionamento guidato "
+"dal computer per garantire ogni volta un posizionamento preciso "
+"dell'impianto e risultati ottimali."
+
+#: .\myApp\templates\allon6.html:54
+msgid "Natural Appearance"
+msgstr "Aspetto naturale"
+
+#: .\myApp\templates\allon6.html:55
+msgid ""
+"Custom-crafted teeth designed to match your facial features and desired "
+"aesthetic, creating a natural, beautiful smile that looks completely "
+"authentic."
+msgstr ""
+"Denti realizzati su misura, progettati per adattarsi ai lineamenti del tuo "
+"viso e all'estetica desiderata, creando un sorriso naturale e bello, "
+"dall'aspetto completamente autentico."
+
+#: .\myApp\templates\allon6.html:60
+msgid "Long-Lasting Solution"
+msgstr "Soluzione a vita"
+
+#: .\myApp\templates\allon6.html:61
+msgid ""
+"With proper care, All-on-6 implants can last decades, providing a permanent "
+"solution that eliminates the need for denture adhesives or frequent "
+"replacements."
+msgstr ""
+"Con la cura adeguata, gli impianti All-on-6 possono durare decenni, offrendo"
+" una soluzione permanente che elimina la necessità di adesivi per protesi o "
+"di frequenti sostituzioni."
+
+#: .\myApp\templates\allon6.html:66
+msgid "Eat What You Love"
+msgstr "Mangia ciò che ami"
+
+#: .\myApp\templates\allon6.html:67
+msgid ""
+"Enjoy all your favorite foods again without restriction. From crispy apples "
+"to tender steaks, your new teeth function just like natural teeth."
+msgstr ""
+"Goditi di nuovo tutti i tuoi cibi preferiti senza restrizioni. Dalle mele "
+"croccanti alle bistecche tenere, i tuoi nuovi denti funzionano esattamente "
+"come i denti naturali."
+
+#: .\myApp\templates\allon6.html:76
+msgid "Your Journey to a New Smile"
+msgstr "Il tuo viaggio verso il sorriso perfetto"
+
+#: .\myApp\templates\allon6.html:77
+msgid ""
+"Our proven 4-step process ensures exceptional results with minimal "
+"discomfort"
+msgstr ""
+"Il nostro collaudato processo in 4 fasi garantisce risultati eccezionali con"
+" il minimo disagio"
+
+#: .\myApp\templates\allon6.html:84 .\myApp\templates\hollywoodsmile.html:72
+msgid "Comprehensive Consultation"
+msgstr "Consulenza online gratuita"
+
+#: .\myApp\templates\allon6.html:85
+msgid ""
+"We begin with a thorough examination using advanced 3D imaging to assess "
+"your oral health and bone structure. Our team will discuss your goals and "
+"create a personalized treatment plan tailored to your specific needs."
+msgstr ""
+"Esame completo che include imaging 3D e scansioni digitali. Valuteremo la "
+"tua salute orale, discuteremo i tuoi obiettivi e creeremo un piano di "
+"trattamento personalizzato."
+
+#: .\myApp\templates\allon6.html:95
+msgid "Precise Implant Placement"
+msgstr "Posizionamento preciso dell'impianto"
+
+#: .\myApp\templates\allon6.html:96
+msgid ""
+"Using computer-guided surgery, we strategically place six titanium implants "
+"at optimal angles to maximize stability and support. This minimally invasive"
+" technique reduces healing time and discomfort."
+msgstr ""
+"Utilizzando la chirurgia computer-guidata, posizioniamo strategicamente sei "
+"impianti in titanio con angolazioni ottimali per massimizzare stabilità e "
+"supporto. Questa tecnica mini-invasiva riduce i tempi di guarigione e il "
+"disagio."
+
+#: .\myApp\templates\allon6.html:106
+msgid "Immediate Teeth Attachment"
+msgstr "Fissaggio immediato dei denti"
+
+#: .\myApp\templates\allon6.html:107
+msgid ""
+"Your custom-designed temporary teeth are attached to the implants the same "
+"day, allowing you to leave with a complete, functional smile. These "
+"temporary teeth look great and function well during healing."
+msgstr ""
+"I denti temporanei personalizzati vengono fissati agli impianti il giorno "
+"stesso, permettendoti di uscire con un sorriso completo e funzionale. Questi"
+" denti temporanei hanno un aspetto magnifico e funzionano bene durante la "
+"guarigione."
+
+#: .\myApp\templates\allon6.html:118
+msgid ""
+"After 3-6 months of healing, we replace your temporary teeth with your "
+"final, permanent restoration. These are crafted from high-quality materials "
+"for optimal aesthetics and durability."
+msgstr ""
+"Dopo 3-6 mesi di guarigione, sostituiremo i denti provvisori con la protesi "
+"definitiva e permanente. Queste sono realizzate con materiali di alta "
+"qualità per un'estetica e una durata ottimali."
+
+#: .\myApp\templates\allon6.html:130
+msgid "All-on-6 vs. Traditional Options"
+msgstr "All-on-6 vs. Opzioni tradizionali"
+
+#: .\myApp\templates\allon6.html:131
+msgid ""
+"See why All-on-6 implants are the superior choice for full-mouth restoration"
+msgstr ""
+"Scopri perché gli impianti All-on-6 sono la scelta migliore per il restauro "
+"completo della bocca"
+
+#: .\myApp\templates\allon6.html:135
+msgid "Feature"
+msgstr "Caratteristica"
+
+#: .\myApp\templates\allon6.html:136
+msgid "All-on-6 Implants"
+msgstr "Impianti All-on-6"
+
+#: .\myApp\templates\allon6.html:137
+msgid "Traditional Dentures"
+msgstr "Protesi tradizionali"
+
+#: .\myApp\templates\allon6.html:141
+msgid "Stability"
+msgstr "Stabilità"
+
+#: .\myApp\templates\allon6.html:142
+msgid "Permanent & Secure"
+msgstr "Permanente e sicuro"
+
+#: .\myApp\templates\allon6.html:143
+msgid "Can Slip or Move"
+msgstr "Può scivolare o muoversi"
+
+#: .\myApp\templates\allon6.html:147
+msgid "Eating Ability"
+msgstr "Capacità di mangiare"
+
+#: .\myApp\templates\allon6.html:148
+msgid "All Foods"
+msgstr "Tutti gli alimenti"
+
+#: .\myApp\templates\allon6.html:149
+msgid "Limited Diet"
+msgstr "Dieta limitata"
+
+#: .\myApp\templates\allon6.html:153
+msgid "Bone Preservation"
+msgstr "Conservazione delle ossa"
+
+#: .\myApp\templates\allon6.html:154
+msgid "Prevents Bone Loss"
+msgstr "Previene la perdita ossea"
+
+#: .\myApp\templates\allon6.html:155
+msgid "Continued Bone Loss"
+msgstr "Perdita ossea continua"
+
+#: .\myApp\templates\allon6.html:159
+msgid "Maintenance"
+msgstr "Manutenzione"
+
+#: .\myApp\templates\allon6.html:160
+msgid "Brush & Floss"
+msgstr "Spazzolino e filo interdentale"
+
+#: .\myApp\templates\allon6.html:161
+msgid "Remove & Soak Daily"
+msgstr "Rimuovere e immergere quotidianamente"
+
+#: .\myApp\templates\allon6.html:165
+msgid "Longevity"
+msgstr "Longevità"
+
+#: .\myApp\templates\allon6.html:166
+msgid "20+ Years"
+msgstr "20+ anni"
+
+#: .\myApp\templates\allon6.html:167
+msgid "5-7 Years"
+msgstr "5-7 anni"
+
+#: .\myApp\templates\allon6.html:171
+msgid "Comfort"
+msgstr "Comfort"
+
+#: .\myApp\templates\allon6.html:172
+msgid "Like Natural Teeth"
+msgstr "Come i denti naturali"
+
+#: .\myApp\templates\allon6.html:173
+msgid "May Cause Sores"
+msgstr "Può causare piaghe"
+
+#: .\myApp\templates\allon6.html:183
+msgid ""
+"Get answers to the most common questions about All-on-6 dental implants"
+msgstr ""
+"Ottieni le risposte alle domande più frequenti sugli impianti dentali All-"
+"on-4"
+
+#: .\myApp\templates\allon6.html:187
+msgid "How long does the All-on-6 procedure take?"
+msgstr "La procedura All-on-4 è dolorosa?"
+
+#: .\myApp\templates\allon6.html:191
+msgid ""
+"The entire procedure typically takes 2-4 hours per arch. You'll receive your"
+" temporary teeth the same day, allowing you to leave with a complete smile. "
+"The final restoration is placed after 3-6 months of healing."
+msgstr ""
+"L'intera procedura dura in genere dalle 2 alle 4 ore per arcata. Riceverai i"
+" tuoi denti provvisori il giorno stesso, permettendoti di uscire con un "
+"sorriso completo. Il restauro definitivo verrà posizionato dopo 3-6 mesi di "
+"guarigione."
+
+#: .\myApp\templates\allon6.html:197
+msgid "Is the All-on-6 procedure painful?"
+msgstr "La procedura All-on-4 è dolorosa?"
+
+#: .\myApp\templates\allon6.html:201
+msgid ""
+"Most patients experience minimal discomfort. We use advanced anesthesia "
+"techniques and provide detailed post-operative care instructions. Most "
+"patients return to normal activities within a few days."
+msgstr ""
+"La maggior parte dei pazienti avverte un disagio minimo. Utilizziamo "
+"tecniche anestesiologiche avanzate e forniamo istruzioni dettagliate per la "
+"cura postoperatoria. La maggior parte dei pazienti torna alle normali "
+"attività entro pochi giorni."
+
+#: .\myApp\templates\allon6.html:207
+msgid "How do I care for my All-on-6 implants?"
+msgstr "Come posso prendermi cura degli impianti All-on-4?"
+
+#: .\myApp\templates\allon6.html:211
+msgid ""
+"Care for your All-on-6 implants just like natural teeth - brush twice daily,"
+" floss regularly, and visit us for routine checkups. We'll provide special "
+"tools and techniques for optimal oral hygiene."
+msgstr ""
+"La cura è simile a quella dei denti naturali: spazzolare i denti due volte "
+"al giorno, usare regolarmente il filo interdentale e sottoporsi a controlli "
+"dal dentista. Potrebbero essere consigliati appositi passafilo o idropulsori"
+" per pulire efficacemente la zona intorno agli impianti."
+
+#: .\myApp\templates\allon6.html:217
+msgid "What is the success rate of All-on-6 implants?"
+msgstr "Cosa posso mangiare con gli impianti All-on-4?"
+
+#: .\myApp\templates\allon6.html:221
+#, python-format
+msgid ""
+"All-on-6 implants have a success rate of over 95%%. With proper care and "
+"regular dental visits, your implants can last decades, making them an "
+"excellent long-term investment in your oral health."
+msgstr ""
+"Gli impianti All-on-6 hanno un tasso di successo superiore al 95%. Con cure "
+"adeguate e visite dentistiche regolari, i tuoi impianti possono durare "
+"decenni, il che li rende un ottimo investimento a lungo termine per la tua "
+"salute orale."
+
+#: .\myApp\templates\allon6.html:227
+msgid "Am I a candidate for All-on-6 implants?"
+msgstr "Sono un candidato per All-on-4?"
+
+#: .\myApp\templates\allon6.html:231
+msgid ""
+"Most patients with missing or failing teeth are candidates for All-on-6. "
+"Even if you have some bone loss, our advanced techniques can often work "
+"around this. A comprehensive consultation will determine your eligibility."
+msgstr ""
+"La maggior parte dei pazienti con denti mancanti o in fase di deterioramento"
+" sono candidati ideali per la tecnica All-on-6. Anche in caso di perdita "
+"ossea, le nostre tecniche avanzate possono spesso ovviare a questo problema."
+" Una consulenza completa determinerà la tua idoneità."
+
+#: .\myApp\templates\allon6.html:237
+msgid "How much do All-on-6 implants cost?"
+msgstr "Quanto costano gli impianti All-on-4?"
+
+#: .\myApp\templates\allon6.html:241
+msgid ""
+"The cost varies based on individual needs and complexity. We offer flexible "
+"financing options and will provide a detailed treatment plan with "
+"transparent pricing during your consultation. Many patients find the long-"
+"term value exceptional compared to traditional alternatives."
+msgstr ""
+"Il costo varia in base alle esigenze individuali e alla complessità. "
+"Offriamo opzioni di finanziamento flessibili e forniremo un piano di "
+"trattamento dettagliato con prezzi trasparenti durante la consulenza. Molti "
+"pazienti trovano il valore a lungo termine eccezionale rispetto alle "
+"alternative tradizionali."
+
+#: .\myApp\templates\allon6.html:247
+msgid "Can I eat normally with All-on-6 implants?"
+msgstr "Cosa posso mangiare con gli impianti All-on-4?"
+
+#: .\myApp\templates\allon6.html:251
+msgid ""
+"Yes! After the initial healing period, you can eat virtually anything you "
+"want. Unlike traditional dentures, All-on-6 implants restore full chewing "
+"function, allowing you to enjoy all your favorite foods without restriction."
+msgstr ""
+"Dopo il periodo di guarigione iniziale, puoi mangiare praticamente tutto ciò"
+" che desideri! Gli impianti All-on-4 ripristinano circa il 90% della tua "
+"naturale capacità masticatoria, permettendoti di gustare bistecche, mele, "
+"pannocchie e altri alimenti che potresti aver evitato con la dentiera."
+
+#: .\myApp\templates\allon6.html:262 .\myApp\templates\dentalaligners.html:90
+msgid "Cutting-Edge Technology"
+msgstr "Tecnologia all'avanguardia"
+
+#: .\myApp\templates\allon6.html:263
+msgid ""
+"We use the most advanced dental technology to ensure precise, predictable "
+"results"
+msgstr ""
+"Utilizziamo la tecnologia dentale più avanzata per garantire risultati "
+"precisi e prevedibili"
+
+#: .\myApp\templates\allon6.html:267
+msgid "3D Imaging & Planning"
+msgstr "Imaging e pianificazione 3D"
+
+#: .\myApp\templates\allon6.html:268
+msgid ""
+"Our state-of-the-art 3D cone beam CT scanner provides detailed images of "
+"your jaw structure, allowing us to plan your treatment with millimeter "
+"precision."
+msgstr ""
+"Il nostro scanner TC 3D a fascio conico all'avanguardia fornisce immagini "
+"dettagliate della struttura della mascella, consentendoci di pianificare il "
+"trattamento con precisione millimetrica."
+
+#: .\myApp\templates\allon6.html:270
+msgid "Computer-Guided Surgery"
+msgstr "Chirurgia guidata dal computer"
+
+#: .\myApp\templates\allon6.html:271
+msgid ""
+"Using advanced surgical guides, we place implants with unmatched accuracy, "
+"reducing surgery time and improving healing outcomes."
+msgstr ""
+"Utilizzando guide chirurgiche avanzate, posizioniamo gli impianti con una "
+"precisione senza pari, riducendo i tempi dell'intervento e migliorando i "
+"risultati della guarigione."
+
+#: .\myApp\templates\allon6.html:273
+msgid "Digital Smile Design"
+msgstr "Progettazione digitale del sorriso"
+
+#: .\myApp\templates\allon6.html:274
+msgid ""
+"Preview your new smile before treatment begins. Our digital design process "
+"ensures your new teeth perfectly complement your facial features."
+msgstr ""
+"Visualizza in anteprima il tuo nuovo sorriso prima dell'inizio del "
+"trattamento. Il nostro processo di progettazione digitale garantisce che i "
+"tuoi nuovi denti si adattino perfettamente ai tuoi lineamenti."
+
+#: .\myApp\templates\allon6.html:285 .\myApp\templates\hollywoodsmile.html:200
+msgid "What Our Patients Say"
+msgstr "Cosa dicono i nostri pazienti"
+
+#: .\myApp\templates\allon6.html:286
+msgid ""
+"Real stories from patients who transformed their lives with All-on-6 "
+"implants"
+msgstr ""
+"Storie vere di pazienti che hanno trasformato la loro vita con gli impianti "
+"All-on-6"
+
+#: .\myApp\templates\allon6.html:293
+msgid ""
+"I can't believe the difference! I went from being embarrassed to smile to "
+"feeling confident and beautiful. The procedure was easier than I expected, "
+"and the results are incredible."
+msgstr ""
+"Non riesco a credere alla differenza! Sono passata dall'imbarazzo di "
+"sorridere a sentirmi sicura di me e bella. La procedura è stata più facile "
+"del previsto e i risultati sono incredibili."
+
+#: .\myApp\templates\allon6.html:302
+msgid ""
+"\"After years of denture problems, All-on-6 implants gave me my life back. I"
+" can eat steak again! The team was professional and caring throughout the "
+"entire process.\""
+msgstr ""
+"\"Dopo anni di problemi con la dentiera, gli impianti All-on-6 mi hanno "
+"restituito la vita. Posso di nuovo mangiare la bistecca! Il team è stato "
+"professionale e premuroso durante l'intero processo.\""
+
+#: .\myApp\templates\allon6.html:311
+msgid ""
+"\"The same-day results were amazing! I walked in with damaged teeth and left"
+" with a beautiful smile. Two years later, I still get compliments on my "
+"teeth every day.\""
+msgstr ""
+"\"I risultati in giornata sono stati sorprendenti! Sono entrato con i denti "
+"rovinati e sono uscito con un sorriso splendido. Due anni dopo, ricevo "
+"ancora complimenti per i miei denti ogni giorno.\""
+
+#: .\myApp\templates\allon6.html:323
+msgid ""
+"Don't wait another day to get the confident smile you deserve. Schedule your"
+" free consultation today and discover how All-on-6 implants can change your "
+"life."
+msgstr ""
+"Fai il primo passo verso un sorriso sicuro e bello. Prenota oggi stesso la "
+"tua consulenza gratuita e scopri se gli impianti dentali All-on-4 sono "
+"adatti a te."
+
+#: .\myApp\templates\allon6.html:324
+msgid "Get Your Free Consultation"
+msgstr "Prenota una consulenza gratuita"
+
+#: .\myApp\templates\allon6.html:329
+msgid "Successful Procedures"
+msgstr "Procedure di successo"
+
+#: .\myApp\templates\allon6.html:337
+msgid "Patient Satisfaction"
+msgstr "Soddisfazione del paziente"
+
+#: .\myApp\templates\allon6.html:341
+msgid "Patient Support"
+msgstr "Supporto al paziente"
+
+#: .\myApp\templates\base\footer.html:15
+msgid ""
+"Transform your smile with cutting-edge dental technology and personalized "
+"care. We're committed to delivering exceptional results that exceed your "
+"expectations."
+msgstr ""
+"Trasforma il tuo sorriso con tecnologie odontoiatriche all'avanguardia e "
+"cure personalizzate. Ci impegniamo a fornire risultati eccezionali che "
+"superino le tue aspettative."
+
+#: .\myApp\templates\base\footer.html:18
+msgid "Modern Tech"
+msgstr "Tecnologia moderna"
+
+#: .\myApp\templates\base\footer.html:19
+msgid "Expert Care"
+msgstr "Assistenza specialistica"
+
+#: .\myApp\templates\base\footer.html:26
+msgid "Services"
+msgstr "Servizi"
+
+#: .\myApp\templates\base\footer.html:40
+msgid "Emergency Care"
+msgstr "Cure di emergenza"
+
+#: .\myApp\templates\base\footer.html:42
+msgid "Contact Info"
+msgstr "Informazioni sui contatti"
+
+#: .\myApp\templates\base\footer.html:47
+msgid "Get in Touch"
+msgstr "Contattaci"
+
+#: .\myApp\templates\base\footer.html:54
+msgid "Chat on WhatsApp"
+msgstr "Chatta su WhatsApp"
+
+#: .\myApp\templates\base\footer.html:72
+msgid "© 2025 Dental Excellence. All rights reserved."
+msgstr "© 2025 Dental Excellence. Tutti i diritti riservati."
+
+#: .\myApp\templates\base\header.html:23 .\myApp\templates\base\header.html:51
+msgid "Contact"
+msgstr "Contatti"
+
+#: .\myApp\templates\contact.html:11
+msgid "Get In Touch"
+msgstr "Contattaci"
+
+#: .\myApp\templates\contact.html:12
+msgid ""
+"We'd love to hear from you. Send us a message and we'll respond as soon as "
+"possible. Let's start a conversation."
+msgstr ""
+"Ci piacerebbe sentire la tua opinione. Inviaci un messaggio e ti "
+"risponderemo il prima possibile. Iniziamo una conversazione."
+
+#: .\myApp\templates\contact.html:17
+msgid "Contact Information"
+msgstr "Informazioni sui contatti"
+
+#: .\myApp\templates\contact.html:26
+msgid "Address"
+msgstr "Indirizzo"
+
+#: .\myApp\templates\contact.html:27
+msgid "Street Bardhok Biba"
+msgstr "Via Bardhok Biba"
+
+#: .\myApp\templates\contact.html:38 .\myApp\templates\home.html:301
+msgid "Phone"
+msgstr "Telefono"
+
+#: .\myApp\templates\contact.html:53
+msgid "Follow Us"
+msgstr "Seguici"
+
+#: .\myApp\templates\contact.html:72 .\myApp\templates\contact.html:90
+#: .\myApp\templates\home.html:360
+msgid "Send Message"
+msgstr "Invia messaggio"
+
+#: .\myApp\templates\contact.html:75
+msgid "Your Name"
+msgstr "Il tuo nome"
+
+#: .\myApp\templates\contact.html:79
+msgid "Your Email"
+msgstr "La tua email"
+
+#: .\myApp\templates\contact.html:83
+msgid "Your Phone Number"
+msgstr "Il tuo numero di telefono"
+
+#: .\myApp\templates\contact.html:87
+msgid "Your Message"
+msgstr "Il tuo messaggio"
+
+#: .\myApp\templates\contact.html:97
+msgid "Find Us"
+msgstr "Trovaci"
+
+#: .\myApp\templates\dentalaligners.html:20 .\myApp\templates\home.html:115
+msgid "Transform Your Smile"
+msgstr "Pronto a trasformare il tuo sorriso?"
+
+#: .\myApp\templates\dentalaligners.html:21
+msgid "Revolutionary Dental Aligners Technology"
+msgstr "Tecnologia rivoluzionaria per allineatori dentali"
+
+#: .\myApp\templates\dentalaligners.html:22
+msgid ""
+"Experience the future of orthodontics with our cutting-edge invisible "
+"aligners. Our advanced treatment system combines precision engineering, "
+"medical-grade materials, and AI-powered planning to deliver exceptional "
+"results with maximum comfort and convenience."
+msgstr ""
+"Scopri il futuro dell'ortodonzia con i nostri allineatori invisibili "
+"all'avanguardia. Il nostro sistema di trattamento avanzato combina "
+"ingegneria di precisione, materiali di qualità medicale e pianificazione "
+"basata sull'intelligenza artificiale per offrire risultati eccezionali con "
+"il massimo comfort e praticità."
+
+#: .\myApp\templates\dentalaligners.html:27
+msgid "Success Rate"
+msgstr "Tasso di successo %"
+
+#: .\myApp\templates\dentalaligners.html:31
+msgid "Months Average"
+msgstr "Media dei mesi"
+
+#: .\myApp\templates\dentalaligners.html:35
+msgid "Smiles Transformed"
+msgstr "Sorrisi trasformati"
+
+#: .\myApp\templates\dentalaligners.html:49
+msgid "Advanced Aligner Technology"
+msgstr "Tecnologia avanzata"
+
+#: .\myApp\templates\dentalaligners.html:50
+msgid ""
+"Our state-of-the-art dental aligners incorporate the latest innovations in "
+"orthodontic science to deliver superior results with unprecedented comfort "
+"and convenience."
+msgstr ""
+"I nostri allineatori dentali all'avanguardia incorporano le ultime "
+"innovazioni nel campo dell'ortodonzia per offrire risultati superiori con un"
+" comfort e una praticità senza precedenti."
+
+#: .\myApp\templates\dentalaligners.html:55
+msgid "SmartTrack Material"
+msgstr "Materiale SmartTrack"
+
+#: .\myApp\templates\dentalaligners.html:56
+#, python-format
+msgid ""
+"Revolutionary thermoplastic material engineered for optimal tooth movement. "
+"Our proprietary SmartTrack technology provides 75%% more predictable "
+"movement and 50%% better retention compared to traditional materials, "
+"ensuring faster and more comfortable treatment."
+msgstr ""
+"Rivoluzionario materiale termoplastico progettato per un movimento dentale "
+"ottimale. La nostra tecnologia proprietaria SmartTrack offre un movimento "
+"più prevedibile del 75% e una ritenzione migliore del 50% rispetto ai "
+"materiali tradizionali, garantendo un trattamento più rapido e confortevole."
+
+#: .\myApp\templates\dentalaligners.html:60
+msgid "Precision Force System"
+msgstr "Sistema di forza di precisione"
+
+#: .\myApp\templates\dentalaligners.html:61
+msgid ""
+"Each aligner applies precisely calculated forces to specific teeth at "
+"optimal moments. Our biomechanical engineering ensures gentle, continuous "
+"pressure that guides teeth into perfect alignment while minimizing "
+"discomfort and maximizing efficiency."
+msgstr ""
+"Ogni allineatore applica forze calcolate con precisione su denti specifici "
+"al momento ottimale. La nostra ingegneria biomeccanica garantisce una "
+"pressione delicata e continua che guida i denti verso un allineamento "
+"perfetto, riducendo al minimo il disagio e massimizzando l'efficienza."
+
+#: .\myApp\templates\dentalaligners.html:65
+msgid "Molecular Engineering"
+msgstr "Ingegneria molecolare"
+
+#: .\myApp\templates\dentalaligners.html:66
+msgid ""
+"Aligners crafted at the molecular level using advanced polymer science. The "
+"unique molecular structure provides superior elasticity, durability, and "
+"optical clarity while maintaining biocompatibility and resistance to "
+"staining and odor."
+msgstr ""
+"Allineatori realizzati a livello molecolare utilizzando la scienza dei "
+"polimeri più avanzata. L'esclusiva struttura molecolare offre elasticità, "
+"durata e trasparenza ottica superiori, mantenendo al contempo "
+"biocompatibilità e resistenza a macchie e odori."
+
+#: .\myApp\templates\dentalaligners.html:70
+msgid "AcceleDent Integration"
+msgstr "Integrazione AcceleDent"
+
+#: .\myApp\templates\dentalaligners.html:71
+#, python-format
+msgid ""
+"Compatible with advanced acceleration technology that can reduce treatment "
+"time by up to 50%%. Gentle micropulses stimulate cellular activity and "
+"enhance bone remodeling, allowing for faster, more comfortable tooth "
+"movement."
+msgstr ""
+"Compatibile con la tecnologia di accelerazione avanzata che può ridurre i "
+"tempi di trattamento fino al 50%. Delicati micropulsi stimolano l'attività "
+"cellulare e migliorano il rimodellamento osseo, consentendo un movimento dei"
+" denti più rapido e confortevole."
+
+#: .\myApp\templates\dentalaligners.html:75
+msgid "Progressive Staging"
+msgstr "Stadiazione progressiva"
+
+#: .\myApp\templates\dentalaligners.html:76
+msgid ""
+"Treatment divided into precise micro-movements with each aligner moving "
+"teeth just 0.25mm. This gradual progression ensures optimal comfort, reduces"
+" treatment complications, and delivers more predictable results throughout "
+"the entire process."
+msgstr ""
+"Trattamento suddiviso in precisi micromovimenti, con ogni allineatore che "
+"sposta i denti di soli 0,25 mm. Questa progressione graduale garantisce un "
+"comfort ottimale, riduce le complicazioni del trattamento e fornisce "
+"risultati più prevedibili durante l'intero processo."
+
+#: .\myApp\templates\dentalaligners.html:80
+msgid "Crystal Clear Aesthetics"
+msgstr "Estetica dentale"
+
+#: .\myApp\templates\dentalaligners.html:81
+#, python-format
+msgid ""
+"Virtually invisible design with 99.7%% transparency and anti-reflective "
+"properties. Advanced optical engineering ensures aligners remain "
+"undetectable even under close inspection, allowing you to smile confidently "
+"throughout treatment."
+msgstr ""
+"Design praticamente invisibile con trasparenza del 99,7% e proprietà "
+"antiriflesso. L'avanzata tecnologia ottica garantisce che gli allineatori "
+"rimangano invisibili anche a un'ispezione ravvicinata, consentendoti di "
+"sorridere con sicurezza durante tutto il trattamento."
+
+#: .\myApp\templates\dentalaligners.html:91
+msgid ""
+"Our advanced technological ecosystem combines AI, 3D modeling, and precision"
+" manufacturing to create the most effective orthodontic treatment available."
+msgstr ""
+"Il nostro ecosistema tecnologico avanzato combina intelligenza artificiale, "
+"modellazione 3D e produzione di precisione per creare il trattamento "
+"ortodontico più efficace disponibile."
+
+#: .\myApp\templates\dentalaligners.html:97
+msgid "AI Treatment Planning"
+msgstr "Pianificazione del trattamento"
+
+#: .\myApp\templates\dentalaligners.html:98
+#, python-format
+msgid ""
+"Our proprietary artificial intelligence analyzes millions of successful "
+"cases to create your optimal treatment plan. Machine learning algorithms "
+"predict outcomes with 99.2%% accuracy and automatically adjust for "
+"individual variations."
+msgstr ""
+"La nostra intelligenza artificiale proprietaria analizza milioni di casi di "
+"successo per creare il piano di trattamento ottimale. Gli algoritmi di "
+"apprendimento automatico prevedono i risultati con una precisione del 99,2% "
+"e si adattano automaticamente alle variazioni individuali."
+
+#: .\myApp\templates\dentalaligners.html:100
+msgid "Predictive modeling based on 10+ million cases"
+msgstr "Modellazione predittiva basata su oltre 10 milioni di casi"
+
+#: .\myApp\templates\dentalaligners.html:101
+msgid "Real-time treatment optimization"
+msgstr "Ottimizzazione del trattamento in tempo reale"
+
+#: .\myApp\templates\dentalaligners.html:102
+msgid "Automatic complication prevention"
+msgstr "Prevenzione automatica delle complicazioni"
+
+#: .\myApp\templates\dentalaligners.html:103
+msgid "Personalized movement patterns"
+msgstr "Assistenza personalizzata al paziente"
+
+#: .\myApp\templates\dentalaligners.html:110
+msgid "3D Precision Modeling"
+msgstr "Modellazione di precisione 3D"
+
+#: .\myApp\templates\dentalaligners.html:111
+msgid ""
+"Advanced intraoral scanning technology captures your teeth with micron-level"
+" precision. Our 3D modeling system creates detailed virtual representations "
+"for exact treatment planning and aligner manufacturing."
+msgstr ""
+"La tecnologia avanzata di scansione intraorale cattura i tuoi denti con una "
+"precisione micrometrica. Il nostro sistema di modellazione 3D crea "
+"rappresentazioni virtuali dettagliate per una pianificazione precisa del "
+"trattamento e la produzione degli allineatori."
+
+#: .\myApp\templates\dentalaligners.html:113
+msgid "Submillimeter scanning accuracy"
+msgstr "Precisione di scansione submillimetrica"
+
+#: .\myApp\templates\dentalaligners.html:114
+msgid "Real-time 3D visualization"
+msgstr "Visualizzazione 3D in tempo reale"
+
+#: .\myApp\templates\dentalaligners.html:115
+msgid "Virtual treatment simulation"
+msgstr "Simulazione virtuale del trattamento"
+
+#: .\myApp\templates\dentalaligners.html:116
+msgid "Progress tracking capabilities"
+msgstr "Capacità di monitoraggio dei progressi"
+
+#: .\myApp\templates\dentalaligners.html:123
+msgid "Robotic Manufacturing"
+msgstr "Produzione robotica"
+
+#: .\myApp\templates\dentalaligners.html:124
+msgid ""
+"State-of-the-art robotic manufacturing ensures each aligner meets exact "
+"specifications. Automated quality control systems verify dimensional "
+"accuracy and material properties before delivery."
+msgstr ""
+"La produzione robotizzata all'avanguardia garantisce che ogni allineatore "
+"soddisfi specifiche precise. Sistemi di controllo qualità automatizzati "
+"verificano la precisione dimensionale e le proprietà dei materiali prima "
+"della consegna."
+
+#: .\myApp\templates\dentalaligners.html:126
+msgid "Sub-micron manufacturing precision"
+msgstr "Precisione di produzione sub-micronica"
+
+#: .\myApp\templates\dentalaligners.html:127
+#, python-format
+msgid "100%% dimensional verification"
+msgstr "Verifica dimensionale al 100%"
+
+#: .\myApp\templates\dentalaligners.html:128
+msgid "Sterile production environment"
+msgstr "Ambiente di produzione sterile"
+
+#: .\myApp\templates\dentalaligners.html:129
+msgid "Quality assurance protocols"
+msgstr "Protocolli di garanzia della qualità"
+
+#: .\myApp\templates\dentalaligners.html:136
+msgid "Smart Monitoring System"
+msgstr "Sistema di monitoraggio intelligente"
+
+#: .\myApp\templates\dentalaligners.html:137
+msgid ""
+"Advanced mobile application with AI-powered progress tracking. Computer "
+"vision technology analyzes your smile progression and provides real-time "
+"feedback to ensure optimal treatment outcomes."
+msgstr ""
+"Applicazione mobile avanzata con monitoraggio dei progressi basato "
+"sull'intelligenza artificiale. La tecnologia di visione artificiale analizza"
+" i progressi del tuo sorriso e fornisce feedback in tempo reale per "
+"garantire risultati di trattamento ottimali."
+
+#: .\myApp\templates\dentalaligners.html:139
+msgid "AI-powered progress analysis"
+msgstr "Analisi dei progressi basata sull'intelligenza artificiale"
+
+#: .\myApp\templates\dentalaligners.html:140
+msgid "Automated compliance tracking"
+msgstr "Monitoraggio automatizzato della conformità"
+
+#: .\myApp\templates\dentalaligners.html:141
+msgid "Real-time treatment adjustments"
+msgstr "Regolazioni del trattamento in tempo reale"
+
+#: .\myApp\templates\dentalaligners.html:142
+msgid "24/7 professional monitoring"
+msgstr "Monitoraggio professionale 24 ore su 24, 7 giorni su 7"
+
+#: .\myApp\templates\dentalaligners.html:153
+msgid "Scientific Treatment Process"
+msgstr "Processo di trattamento scientifico"
+
+#: .\myApp\templates\dentalaligners.html:154
+msgid ""
+"Our evidence-based treatment protocol combines advanced diagnostics, "
+"precision planning, and continuous monitoring to ensure optimal results."
+msgstr ""
+"Il nostro protocollo di trattamento basato sull'evidenza combina diagnosi "
+"avanzate, pianificazione di precisione e monitoraggio continuo per garantire"
+" risultati ottimali."
+
+#: .\myApp\templates\dentalaligners.html:162
+msgid "Comprehensive Digital Assessment"
+msgstr "Valutazione digitale completa"
+
+#: .\myApp\templates\dentalaligners.html:163
+msgid ""
+"Advanced intraoral scanning captures detailed 3D models of your teeth and "
+"bite. Our AI system analyzes bone density, root positions, and soft tissue "
+"characteristics to create a comprehensive treatment foundation. Includes "
+"digital radiographs and photographic documentation for complete case "
+"analysis."
+msgstr ""
+"La scansione intraorale avanzata acquisisce modelli 3D dettagliati dei denti"
+" e del morso. Il nostro sistema di intelligenza artificiale analizza la "
+"densità ossea, la posizione delle radici e le caratteristiche dei tessuti "
+"molli per creare una base di trattamento completa. Include radiografie "
+"digitali e documentazione fotografica per un'analisi completa del caso."
+
+#: .\myApp\templates\dentalaligners.html:170
+msgid "AI-Powered Treatment Design"
+msgstr "Trattamento completo in pochi giorni"
+
+#: .\myApp\templates\dentalaligners.html:171
+msgid ""
+"Machine learning algorithms analyze your unique case against millions of "
+"successful treatments. Creates personalized biomechanical models predicting "
+"optimal force vectors, timing sequences, and movement patterns. Includes "
+"virtual treatment simulation showing your final smile transformation."
+msgstr ""
+"Gli algoritmi di apprendimento automatico analizzano il tuo caso specifico "
+"confrontandolo con milioni di trattamenti di successo. Crea modelli "
+"biomeccanici personalizzati che prevedono vettori di forza, sequenze "
+"temporali e schemi di movimento ottimali. Include una simulazione virtuale "
+"del trattamento che mostra la trasformazione finale del tuo sorriso."
+
+#: .\myApp\templates\dentalaligners.html:178
+msgid "Precision Manufacturing"
+msgstr "Produzione di precisione"
+
+#: .\myApp\templates\dentalaligners.html:179
+msgid ""
+"Each aligner is robotically manufactured to exact specifications using "
+"medical-grade SmartTrack material. Quality control systems verify "
+"dimensional accuracy within 0.1mm tolerances. Aligners undergo sterile "
+"packaging and batch tracking for complete traceability."
+msgstr ""
+"Ogni allineatore è prodotto roboticamente secondo specifiche precise "
+"utilizzando il materiale SmartTrack di grado medicale. I sistemi di "
+"controllo qualità verificano la precisione dimensionale entro tolleranze di "
+"0,1 mm. Gli allineatori vengono confezionati in modo sterile e tracciati in "
+"lotti per una tracciabilità completa."
+
+#: .\myApp\templates\dentalaligners.html:186
+msgid "Continuous Progress Monitoring"
+msgstr "Monitoraggio continuo dei progressi"
+
+#: .\myApp\templates\dentalaligners.html:187
+msgid ""
+"Smart monitoring system tracks your progress using computer vision and AI "
+"analysis. Weekly progress photos are automatically analyzed to ensure "
+"treatment stays on track. Real-time adjustments can be made to optimize "
+"outcomes and prevent complications."
+msgstr ""
+"Un sistema di monitoraggio intelligente monitora i tuoi progressi "
+"utilizzando la visione artificiale e l'analisi dell'intelligenza "
+"artificiale. Le foto dei progressi settimanali vengono analizzate "
+"automaticamente per garantire che il trattamento proceda secondo i piani. È "
+"possibile apportare modifiche in tempo reale per ottimizzare i risultati e "
+"prevenire le complicanze."
+
+#: .\myApp\templates\dentalaligners.html:194
+msgid "Retention and Stabilization"
+msgstr "Ritenzione e stabilizzazione"
+
+#: .\myApp\templates\dentalaligners.html:195
+msgid ""
+"Custom retention protocol designed specifically for your case. Clear "
+"retainers maintain tooth positions while bone and soft tissues adapt. "
+"Lifetime retention monitoring ensures your smile remains stable and "
+"beautiful for years to come."
+msgstr ""
+"Protocollo di contenzione personalizzato, studiato appositamente per il tuo "
+"caso. I retainer trasparenti mantengono la posizione dei denti mentre l'osso"
+" e i tessuti molli si adattano. Il monitoraggio della contenzione a vita "
+"garantisce che il tuo sorriso rimanga stabile e bello per gli anni a venire."
+
+#: .\myApp\templates\dentalaligners.html:205
+msgid "Treatable Conditions"
+msgstr "Condizioni trattabili"
+
+#: .\myApp\templates\dentalaligners.html:206
+msgid ""
+"Our advanced aligner system effectively treats a wide range of orthodontic "
+"conditions, from simple spacing issues to complex bite problems."
+msgstr ""
+"Il nostro sistema avanzato di allineatori tratta efficacemente un'ampia "
+"gamma di condizioni ortodontiche, dai semplici problemi di spaziatura ai "
+"complessi problemi di morso."
+
+#: .\myApp\templates\dentalaligners.html:211
+msgid "Spacing Issues"
+msgstr "Problemi di spaziatura"
+
+#: .\myApp\templates\dentalaligners.html:212
+msgid ""
+"Gaps between teeth caused by missing teeth, small teeth, or jaw size "
+"discrepancies. Aligners gradually close spaces while maintaining proper "
+"proportions."
+msgstr ""
+"Spazi tra i denti causati da denti mancanti, denti piccoli o discrepanze "
+"nelle dimensioni della mascella. Gli allineatori chiudono gradualmente gli "
+"spazi mantenendo le proporzioni corrette."
+
+#: .\myApp\templates\dentalaligners.html:216
+msgid "Crowding"
+msgstr "Affollamento"
+
+#: .\myApp\templates\dentalaligners.html:217
+msgid ""
+"Insufficient space causing teeth to overlap or twist. Treatment creates "
+"space through controlled expansion and precise repositioning."
+msgstr ""
+"Insufficient space causing teeth to overlap or twist. Treatment creates "
+"space through controlled expansion and precise repositioning."
+
+#: .\myApp\templates\dentalaligners.html:221
+msgid "Overbite"
+msgstr "Morso profondo"
+
+#: .\myApp\templates\dentalaligners.html:222
+msgid ""
+"Upper teeth extending too far over lower teeth. Aligners reposition teeth "
+"and can modify jaw relationships for optimal function."
+msgstr ""
+"Denti superiori che si estendono troppo sui denti inferiori. Gli allineatori"
+" riposizionano i denti e possono modificare i rapporti mascellari per una "
+"funzionalità ottimale."
+
+#: .\myApp\templates\dentalaligners.html:226
+msgid "Underbite"
+msgstr "Morso inverso"
+
+#: .\myApp\templates\dentalaligners.html:227
+msgid ""
+"Lower teeth protruding beyond upper teeth. Treatment involves complex "
+"biomechanics to achieve proper bite alignment."
+msgstr ""
+"Denti inferiori sporgenti rispetto ai denti superiori. Il trattamento "
+"prevede una biomeccanica complessa per ottenere un corretto allineamento del"
+" morso."
+
+#: .\myApp\templates\dentalaligners.html:231
+msgid "Crossbite"
+msgstr "Morso incrociato"
+
+#: .\myApp\templates\dentalaligners.html:232
+msgid ""
+"Misalignment where some upper teeth sit inside lower teeth. Corrected "
+"through precise lateral movement and expansion."
+msgstr ""
+"Disallineamento in cui alcuni denti superiori si inseriscono all'interno di "
+"quelli inferiori. Correzione tramite precisi movimenti laterali ed "
+"espansione."
+
+#: .\myApp\templates\dentalaligners.html:236
+msgid "Open Bite"
+msgstr "Morso aperto"
+
+#: .\myApp\templates\dentalaligners.html:237
+msgid ""
+"Gap between upper and lower teeth when biting down. Treatment involves "
+"intrusion and extrusion movements to close the opening."
+msgstr ""
+"Spazio tra i denti superiori e inferiori durante la masticazione. Il "
+"trattamento prevede movimenti di intrusione ed estrusione per chiudere "
+"l'apertura."
+
+#: .\myApp\templates\dentalaligners.html:246
+msgid "Midline Deviation"
+msgstr "Deviazione della linea mediana"
+
+#: .\myApp\templates\dentalaligners.html:247
+msgid ""
+"Misalignment of the center line between upper and lower teeth. Corrected "
+"through asymmetric movement patterns."
+msgstr ""
+"Disallineamento della linea mediana tra i denti superiori e inferiori. "
+"Correzione tramite schemi di movimento asimmetrici."
+
+#: .\myApp\templates\dentalaligners.html:256
+msgid "The Science Behind Aligners"
+msgstr "La scienza dietro gli allineatori"
+
+#: .\myApp\templates\dentalaligners.html:257
+msgid ""
+"Our treatment approach is grounded in peer-reviewed research and evidence-"
+"based orthodontic principles."
+msgstr ""
+"Il nostro approccio terapeutico si basa su ricerche sottoposte a revisione "
+"paritaria e su principi ortodontici basati sull'evidenza."
+
+#: .\myApp\templates\dentalaligners.html:262
+msgid ""
+"Aligner orthodontics utilizes the principle of controlled force application "
+"to stimulate cellular remodeling in the periodontal ligament and alveolar "
+"bone. When optimal forces (25-75 grams) are applied to teeth, osteoblasts "
+"and osteoclasts work together to remodel bone tissue, allowing for "
+"physiologic tooth movement."
+msgstr ""
+"L'ortodonzia con allineatori sfrutta il principio dell'applicazione "
+"controllata di una forza per stimolare il rimodellamento cellulare nel "
+"legamento parodontale e nell'osso alveolare. Quando vengono applicate forze "
+"ottimali (25-75 grammi) ai denti, osteoblasti e osteoclasti lavorano insieme"
+" per rimodellare il tessuto osseo, consentendo il movimento fisiologico dei "
+"denti."
+
+#: .\myApp\templates\dentalaligners.html:265
+msgid ""
+"Our SmartTrack material maintains consistent force delivery over the 14-day "
+"wear period, unlike traditional materials that lose effectiveness after 3-5 "
+"days. This sustained force application results in more predictable movement "
+"and reduced treatment time."
+msgstr ""
+"Il nostro materiale SmartTrack mantiene un'erogazione di forza costante per "
+"tutti i 14 giorni di utilizzo, a differenza dei materiali tradizionali che "
+"perdono efficacia dopo 3-5 giorni. Questa applicazione di forza continua si "
+"traduce in movimenti più prevedibili e tempi di trattamento ridotti."
+
+#: .\myApp\templates\dentalaligners.html:268
+msgid ""
+"Clinical studies demonstrate that our staged approach, moving teeth 0.25mm "
+"per aligner, optimizes the bone remodeling process while minimizing root "
+"resorption and maintaining periodontal health throughout treatment."
+msgstr ""
+"Studi clinici dimostrano che il nostro approccio graduale, che prevede lo "
+"spostamento dei denti di 0,25 mm per allineatore, ottimizza il processo di "
+"rimodellamento osseo, riducendo al minimo il riassorbimento radicolare e "
+"mantenendo la salute parodontale durante tutto il trattamento."
+
+#: .\myApp\templates\dentalaligners.html:274
+msgid "Optimal Force Range"
+msgstr "Intervallo di forza ottimale"
+
+#: .\myApp\templates\dentalaligners.html:278
+msgid "Movement Per Stage"
+msgstr "Movimento per fase"
+
+#: .\myApp\templates\dentalaligners.html:282
+msgid "Bone Remodeling Cycle"
+msgstr "Ciclo di rimodellamento osseo"
+
+#: .\myApp\templates\dentalaligners.html:286
+msgid "Predictability Rate"
+msgstr "Tasso di prevedibilità"
+
+#: .\myApp\templates\dentalaligners.html:300
+msgid "Safety & Biocompatibility"
+msgstr "Sicurezza e biocompatibilità"
+
+#: .\myApp\templates\dentalaligners.html:301
+msgid ""
+"Patient safety is our highest priority. Our aligners meet the strictest "
+"medical device standards and undergo rigorous testing protocols."
+msgstr ""
+"La sicurezza del paziente è la nostra massima priorità. I nostri allineatori"
+" soddisfano i più severi standard per i dispositivi medici e sono sottoposti"
+" a rigorosi protocolli di test."
+
+#: .\myApp\templates\dentalaligners.html:306
+msgid "FDA Cleared Materials"
+msgstr "Materiali approvati dalla FDA"
+
+#: .\myApp\templates\dentalaligners.html:307
+msgid ""
+"All aligner materials are FDA 510(k) cleared medical devices. Extensive "
+"biocompatibility testing ensures no adverse reactions or toxic effects. "
+"Materials meet USP Class VI standards for medical plastics."
+msgstr ""
+"Tutti i materiali degli allineatori sono dispositivi medici approvati dalla "
+"FDA 510(k). Ampi test di biocompatibilità garantiscono l'assenza di reazioni"
+" avverse o effetti tossici. I materiali soddisfano gli standard USP Classe "
+"VI per le materie plastiche medicali."
+
+#: .\myApp\templates\dentalaligners.html:311
+msgid "BPA-Free Composition"
+msgstr "Prenota una consulenza gratuita"
+
+#: .\myApp\templates\dentalaligners.html:312
+msgid ""
+"Our SmartTrack material is completely free from BPA, phthalates, and other "
+"potentially harmful chemicals. Independent laboratory testing confirms "
+"purity and safety for extended oral contact."
+msgstr ""
+"Il nostro materiale SmartTrack è completamente privo di BPA, ftalati e altre"
+" sostanze chimiche potenzialmente nocive. Test di laboratorio indipendenti "
+"ne confermano la purezza e la sicurezza per il contatto orale prolungato."
+
+#: .\myApp\templates\dentalaligners.html:316
+msgid "Antimicrobial Properties"
+msgstr "Proprietà antimicrobiche"
+
+#: .\myApp\templates\dentalaligners.html:317
+msgid ""
+"Advanced material formulation includes antimicrobial agents that prevent "
+"bacterial growth and biofilm formation. Maintains oral hygiene and reduces "
+"risk of cavities or gum disease during treatment."
+msgstr ""
+"La formulazione avanzata del materiale include agenti antimicrobici che "
+"prevengono la crescita batterica e la formazione di biofilm. Mantiene "
+"l'igiene orale e riduce il rischio di carie o malattie gengivali durante il "
+"trattamento."
+
+#: .\myApp\templates\dentalaligners.html:321
+msgid "Clinical Testing"
+msgstr "Test clinici"
+
+#: .\myApp\templates\dentalaligners.html:322
+msgid ""
+"Extensive clinical trials involving over 100,000 patients demonstrate "
+"excellent safety profile. Continuous post-market surveillance monitors any "
+"potential adverse events or complications."
+msgstr ""
+"Ampi studi clinici condotti su oltre 100.000 pazienti dimostrano un "
+"eccellente profilo di sicurezza. La sorveglianza continua post-marketing "
+"monitora eventuali eventi avversi o complicanze."
+
+#: .\myApp\templates\dentalaligners.html:326
+msgid "Hypoallergenic Design"
+msgstr "Design ipoallergenico"
+
+#: .\myApp\templates\dentalaligners.html:327
+msgid ""
+"Specially formulated for patients with sensitivities. Contains no latex, "
+"nickel, or common allergens. Suitable for patients with metal allergies who "
+"cannot tolerate traditional braces."
+msgstr ""
+"Specificamente formulato per pazienti con sensibilità. Non contiene lattice,"
+" nichel o allergeni comuni. Adatto a pazienti con allergie ai metalli che "
+"non tollerano gli apparecchi tradizionali."
+
+#: .\myApp\templates\dentalaligners.html:331
+msgid "Eco-Friendly Manufacturing"
+msgstr "Produzione ecosostenibile"
+
+#: .\myApp\templates\dentalaligners.html:332
+msgid ""
+"Sustainable production processes minimize environmental impact. Aligners are"
+" recyclable through specialized programs. Carbon-neutral shipping and "
+"packaging options available."
+msgstr ""
+"Processi di produzione sostenibili riducono al minimo l'impatto ambientale. "
+"Gli allineatori sono riciclabili tramite programmi specializzati. Sono "
+"disponibili opzioni di spedizione e imballaggio a zero emissioni di "
+"carbonio."
+
+#: .\myApp\templates\hollywoodsmile.html:18
+msgid "Hollywood Smile Dental Implants"
+msgstr "Impianti dentali All-on-6"
+
+#: .\myApp\templates\hollywoodsmile.html:19
+msgid ""
+"Transform your smile with premium dental implants. Advanced technology, "
+"expert care, and stunning results that last a lifetime."
+msgstr ""
+"Trasforma il tuo sorriso con impianti dentali di alta qualità. Tecnologia "
+"avanzata, cure specialistiche e risultati sorprendenti che durano tutta la "
+"vita."
+
+#: .\myApp\templates\hollywoodsmile.html:20
+msgid "Get Your Dream Smile Today"
+msgstr "Ottieni il sorriso dei tuoi sogni oggi stesso"
+
+#: .\myApp\templates\hollywoodsmile.html:28
+msgid "Why Choose Our Dental Implants?"
+msgstr "Perché scegliere Dental Destination?"
+
+#: .\myApp\templates\hollywoodsmile.html:32
+msgid "Premium Materials"
+msgstr "Materiali approvati dalla FDA"
+
+#: .\myApp\templates\hollywoodsmile.html:33
+msgid ""
+"We use only the highest quality titanium implants and ceramic crowns, "
+"ensuring durability and a natural appearance that blends seamlessly with "
+"your existing teeth."
+msgstr ""
+"Utilizziamo solo impianti in titanio e corone in ceramica della massima "
+"qualità, garantendo durata e un aspetto naturale che si integra "
+"perfettamente con i denti esistenti."
+
+#: .\myApp\templates\hollywoodsmile.html:38
+msgid ""
+"State-of-the-art 3D imaging and computer-guided implant placement ensure "
+"precise positioning and optimal results with minimal discomfort."
+msgstr ""
+"Utilizziamo tecniche di imaging 3D all'avanguardia e posizionamento guidato "
+"dal computer per garantire ogni volta un posizionamento preciso "
+"dell'impianto e risultati ottimali."
+
+#: .\myApp\templates\hollywoodsmile.html:42
+msgid "Expert Specialists"
+msgstr "Le nostre specializzazioni"
+
+#: .\myApp\templates\hollywoodsmile.html:43
+msgid ""
+"Our board-certified oral surgeons and prosthodontists have over 20 years of "
+"combined experience in implant dentistry and cosmetic procedures."
+msgstr ""
+"I nostri chirurghi orali e protesisti certificati vantano oltre 20 anni di "
+"esperienza complessiva in implantologia e procedure estetiche."
+
+#: .\myApp\templates\hollywoodsmile.html:47
+msgid "Natural Results"
+msgstr "Risultati in giornata"
+
+#: .\myApp\templates\hollywoodsmile.html:48
+msgid ""
+"Custom-designed implants that match your facial structure and natural tooth "
+"color, creating a Hollywood-worthy smile that looks and feels authentic."
+msgstr ""
+"Denti realizzati su misura, progettati per adattarsi ai lineamenti del tuo "
+"viso e all'estetica desiderata, creando un sorriso naturale e bello, "
+"dall'aspetto completamente autentico."
+
+#: .\myApp\templates\hollywoodsmile.html:52
+msgid "Lifetime Warranty"
+msgstr "Garanzia a vita"
+
+#: .\myApp\templates\hollywoodsmile.html:53
+msgid ""
+"We stand behind our work with comprehensive warranties and ongoing "
+"maintenance support to ensure your investment lasts a lifetime."
+msgstr ""
+"Garantiamo il nostro lavoro con garanzie complete e un supporto di "
+"manutenzione continuo per garantire che il tuo investimento duri una vita."
+
+#: .\myApp\templates\hollywoodsmile.html:57
+msgid "Fast Results"
+msgstr "Risultati in giornata"
+
+#: .\myApp\templates\hollywoodsmile.html:58
+msgid ""
+"Same-day temporary crowns available, with final restorations completed in "
+"just 3-6 months using our accelerated healing protocols."
+msgstr ""
+"Corone provvisorie disponibili in giornata, con restauri definitivi "
+"completati in soli 3-6 mesi utilizzando i nostri protocolli di guarigione "
+"accelerata."
+
+#: .\myApp\templates\hollywoodsmile.html:67
+msgid "Your Journey to a Perfect Smile"
+msgstr "Il tuo viaggio verso il sorriso perfetto"
+
+#: .\myApp\templates\hollywoodsmile.html:73
+msgid ""
+"Detailed examination, 3D CT scans, and personalized treatment planning to "
+"design your perfect smile transformation."
+msgstr ""
+"Esame dettagliato, TAC 3D e pianificazione personalizzata del trattamento "
+"per progettare la trasformazione perfetta del tuo sorriso."
+
+#: .\myApp\templates\hollywoodsmile.html:79
+msgid "Precision Implant Placement"
+msgstr "Posizionamento preciso dell'impianto"
+
+#: .\myApp\templates\hollywoodsmile.html:80
+msgid ""
+"Computer-guided surgery ensures optimal positioning with minimal "
+"invasiveness and reduced healing time."
+msgstr ""
+"La chirurgia computerizzata garantisce un posizionamento ottimale con "
+"un'invasività minima e tempi di guarigione ridotti."
+
+#: .\myApp\templates\hollywoodsmile.html:86
+msgid "Healing & Integration"
+msgstr "Integrazione AcceleDent"
+
+#: .\myApp\templates\hollywoodsmile.html:87
+msgid ""
+"Advanced healing protocols and temporary solutions maintain your appearance "
+"while implants fuse with your jawbone."
+msgstr ""
+"I protocolli di guarigione avanzati e le soluzioni temporanee mantengono il "
+"tuo aspetto mentre gli impianti si fondono con la tua mascella."
+
+#: .\myApp\templates\hollywoodsmile.html:94
+msgid ""
+"Custom-crafted permanent crowns are attached, completing your Hollywood "
+"smile transformation."
+msgstr ""
+"Vengono applicate corone permanenti realizzate su misura, completando la "
+"trasformazione del tuo sorriso da Hollywood."
+
+#: .\myApp\templates\hollywoodsmile.html:104
+msgid "Transform Your Life"
+msgstr "Pronto a trasformare il tuo sorriso?"
+
+#: .\myApp\templates\hollywoodsmile.html:109
+msgid "Permanent Solution"
+msgstr "Soluzione a vita"
+
+#: .\myApp\templates\hollywoodsmile.html:110
+msgid "Unlike dentures or bridges, implants are a permanent tooth replacement"
+msgstr ""
+"A differenza delle protesi dentarie o dei ponti, gli impianti sono una "
+"sostituzione permanente dei denti"
+
+#: .\myApp\templates\hollywoodsmile.html:116
+msgid "Preserve Jawbone"
+msgstr "Conservazione delle ossa"
+
+#: .\myApp\templates\hollywoodsmile.html:117
+msgid "Prevents bone loss and maintains facial structure"
+msgstr "Previene la perdita ossea e mantiene la struttura del viso"
+
+#: .\myApp\templates\hollywoodsmile.html:123
+msgid "Natural Function"
+msgstr "Funzione naturale"
+
+#: .\myApp\templates\hollywoodsmile.html:124
+msgid "Eat, speak, and smile with complete confidence"
+msgstr "Mangia, parla e sorridi con assoluta sicurezza"
+
+#: .\myApp\templates\hollywoodsmile.html:130
+msgid "No Dietary Restrictions"
+msgstr "Restauro finale"
+
+#: .\myApp\templates\hollywoodsmile.html:131
+msgid "Enjoy all your favorite foods without worry"
+msgstr "Goditi tutti i tuoi cibi preferiti senza preoccupazioni"
+
+#: .\myApp\templates\hollywoodsmile.html:137
+msgid "Boost Confidence"
+msgstr "Aumenta la fiducia"
+
+#: .\myApp\templates\hollywoodsmile.html:138
+msgid "Regain your self-esteem with a beautiful, natural smile"
+msgstr "Ritrova la tua autostima con un sorriso bello e naturale"
+
+#: .\myApp\templates\hollywoodsmile.html:144
+msgid "Easy Maintenance"
+msgstr "Manutenzione"
+
+#: .\myApp\templates\hollywoodsmile.html:145
+msgid "Care for implants just like natural teeth"
+msgstr "Prenditi cura degli impianti proprio come i denti naturali"
+
+#: .\myApp\templates\hollywoodsmile.html:155
+msgid "Amazing Transformations"
+msgstr "Trasformazioni sorprendenti"
+
+#: .\myApp\templates\hollywoodsmile.html:164
+msgid ""
+"My confidence skyrocketed after getting my implants. I can't stop smiling!"
+msgstr ""
+"La mia autostima è aumentata vertiginosamente dopo l'impianto. Non riesco a "
+"smettere di sorridere!"
+
+#: .\myApp\templates\hollywoodsmile.html:173
+msgid ""
+"Professional results that exceeded my expectations. Perfect bite and natural"
+" look."
+msgstr ""
+"Risultati professionali che hanno superato le mie aspettative. Morso "
+"perfetto e aspetto naturale."
+
+#: .\myApp\templates\hollywoodsmile.html:182
+msgid "Life-changing experience. I look 10 years younger and feel amazing!"
+msgstr ""
+"Un'esperienza che mi ha cambiato la vita. Sembro 10 anni più giovane e mi "
+"sento benissimo!"
+
+#: .\myApp\templates\hollywoodsmile.html:191
+msgid ""
+"The Hollywood smile I always dreamed of. Painless procedure, incredible "
+"results."
+msgstr ""
+"Il sorriso hollywoodiano che ho sempre sognato. Procedura indolore, "
+"risultati incredibili."
+
+#: .\myApp\templates\hollywoodsmile.html:204
+msgid ""
+"The entire experience was beyond my expectations. From consultation to final"
+" results, every step was professional and comfortable. My new smile has "
+"transformed not just my appearance, but my entire confidence level."
+msgstr ""
+"L'intera esperienza ha superato le mie aspettative. Dalla consulenza ai "
+"risultati finali, ogni fase è stata professionale e confortevole. Il mio "
+"nuovo sorriso ha trasformato non solo il mio aspetto, ma anche la mia "
+"autostima."
+
+#: .\myApp\templates\hollywoodsmile.html:217
+msgid ""
+"I was terrified of dental procedures, but the team made me feel completely "
+"at ease. The technology they use is incredible, and the results speak for "
+"themselves. I can finally eat all my favorite foods again!"
+msgstr ""
+"Ero terrorizzata dalle procedure dentistiche, ma il team mi ha fatto sentire"
+" completamente a mio agio. La tecnologia che utilizzano è incredibile e i "
+"risultati parlano da soli. Finalmente posso mangiare di nuovo tutti i miei "
+"cibi preferiti!"
+
+#: .\myApp\templates\hollywoodsmile.html:230
+msgid ""
+"After years of hiding my smile, I finally feel like myself again. The "
+"implants look and feel so natural that I forget they're not my original "
+"teeth. Best investment I've ever made in myself."
+msgstr ""
+"Dopo anni passati a nascondere il mio sorriso, finalmente mi sento di nuovo "
+"me stessa. Gli impianti hanno un aspetto e una sensazione così naturali che "
+"mi dimentico che non sono i miei denti originali. Il miglior investimento "
+"che abbia mai fatto su me stessa."
+
+#: .\myApp\templates\hollywoodsmile.html:249
+msgid "Ready for Your Hollywood Smile?"
+msgstr "Pronto a trasformare il tuo sorriso?"
+
+#: .\myApp\templates\hollywoodsmile.html:250
+msgid ""
+"Join thousands of satisfied patients who have transformed their lives with "
+"our premium dental implant services. Your perfect smile is just one call "
+"away."
+msgstr ""
+"Unisciti a migliaia di pazienti soddisfatti che hanno trasformato la loro "
+"vita con i nostri servizi di implantologia dentale premium. Il tuo sorriso "
+"perfetto è a portata di una chiamata."
+
+#: .\myApp\templates\hollywoodsmile.html:262
+msgid "Visit Our Clinic"
+msgstr "Visita la nostra clinica"
+
+#: .\myApp\templates\hollywoodsmile.html:268
+msgid "Office Hours"
+msgstr "Orari di ufficio"
+
+#: .\myApp\templates\home.html:11
+#| msgid "Your Name"
+msgid "Your"
+msgstr "Il tuo nome"
+
+#: .\myApp\templates\home.html:11
+msgid "Beauty"
+msgstr "Bellezza"
+
+#: .\myApp\templates\home.html:11
+msgid "Our"
+msgstr "Nostra"
+
+#: .\myApp\templates\home.html:11
+#| msgid "Years Experience"
+msgid "Experience"
+msgstr "Anni di esperienza"
+
+#: .\myApp\templates\home.html:22
+#| msgid "Why Choose Dental Destination?"
+msgid "About Dental Destination"
+msgstr "Perché scegliere Dental Destination?"
+
+#: .\myApp\templates\home.html:23
+msgid "Where European Excellence Meets Personalized Care"
+msgstr "Dove l'eccellenza europea incontra l'assistenza personalizzata"
+
+#: .\myApp\templates\home.html:29
+#| msgid ""
+#| "\n"
+#| "                    Dental Destination is more than a clinic – it is a destination for health and smiles! Located in the heart of Tirana, \n"
+#| "                    we combine professionalism, European quality, and personalized care for every patient who entrusts us with their smile.\n"
+#| "                    "
+msgid ""
+"Dental Destination is a modern dental clinic, specialized in providing "
+"advanced dental treatments to local and international patients. Located in "
+"the heart of Tirana, we combine professionalism, European quality, and "
+"personalized care for every patient who entrusts us with their smile."
+msgstr ""
+"Dental Destination è più di una clinica: è una destinazione per la salute e il sorriso! Situato nel cuore di Tirana,\n"
+"uniamo professionalità, qualità europea e cure personalizzate per ogni paziente che ci affida il proprio sorriso."
+
+#: .\myApp\templates\home.html:33
+#| msgid ""
+#| "\n"
+#| "                    Our staff consists of doctors with many years of experience and trained abroad, who use state-of-the-art equipment \n"
+#| "                    and technology, guaranteeing safety, efficiency and excellent aesthetic results. We believe that every patient deserves \n"
+#| "                    the highest standard of dental care, delivered with compassion and expertise.\n"
+#| "                    "
+msgid ""
+"Our staff consists of doctors with many years of experience and trained "
+"abroad, who use state-of-the-art equipment and technology, guaranteeing "
+"safety, efficiency, and excellent aesthetic results."
+msgstr ""
+"Il nostro staff è composto da medici con pluriennale esperienza e formazione all'estero, che utilizzano attrezzature e tecnologie all'avanguardia, garantendo sicurezza, efficienza e risultati estetici eccellenti. Crediamo che ogni paziente meriti\n"
+"i più alti standard di cure odontoiatriche, fornite con compassione e competenza."
+
+#: .\myApp\templates\home.html:39
+#| msgid "Modern Implantology"
+msgid "Modern implantology"
+msgstr "Implantologia moderna"
+
+#: .\myApp\templates\home.html:40
+msgid "Dental aesthetics (faccettes, whitening)"
+msgstr "Estetica dentale (faccette, sbiancamento)"
+
+#: .\myApp\templates\home.html:41
+msgid "Orthodontics (braces & aligners)"
+msgstr "Ortodonzia (apparecchi e allineatori)"
+
+#: .\myApp\templates\home.html:42
+msgid "Oral surgery and advanced treatments"
+msgstr "Chirurgia orale e trattamenti avanzati"
+
+#: .\myApp\templates\home.html:65
+#| msgid "Internationally Trained Doctors"
+msgid "International Standards"
+msgstr "Medici formati a livello internazionale"
+
+#: .\myApp\templates\home.html:66
+msgid ""
+"European-trained doctors using state-of-the-art equipment and technology for"
+" world-class dental care."
+msgstr ""
+"Medici formati in Europa che utilizzano tecnologie e attrezzature "
+"all'avanguardia per cure odontoiatriche di livello mondiale."
+
+#: .\myApp\templates\home.html:71
+#| msgid "Years Experience"
+msgid "Premium Experience"
+msgstr "Anni di esperienza"
+
+#: .\myApp\templates\home.html:72
+msgid ""
+"Personalized care with focus on safety, efficiency, and excellent aesthetic "
+"results for every patient."
+msgstr ""
+"Cure personalizzate con particolare attenzione alla sicurezza, "
+"all'efficienza e a risultati estetici eccellenti per ogni paziente."
+
+#: .\myApp\templates\home.html:77
+#| msgid "Permanent Solution"
+msgid "Prime Location"
+msgstr "Soluzione a vita"
+
+#: .\myApp\templates\home.html:78
+msgid ""
+"Conveniently located in the heart of Tirana, easily accessible for both "
+"local and international patients."
+msgstr ""
+"Situato in posizione strategica nel cuore di Tirana, facilmente "
+"raggiungibile sia dai pazienti locali che da quelli internazionali."
+
+#: .\myApp\templates\home.html:85
+#| msgid "Free Online Consultation"
+msgid "Free online consultation"
+msgstr "Consulenza online gratuita"
+
+#: .\myApp\templates\home.html:86
+msgid "Accommodation in 4/5 star hotels"
+msgstr "Sistemazione in hotel 4/5 stelle"
+
+#: .\myApp\templates\home.html:87
+msgid "VIP transportation and personal translator"
+msgstr "Trasporto VIP e traduttore personale"
+
+#: .\myApp\templates\home.html:88
+msgid "Fast and safe treatment in just a few days"
+msgstr "Trattamento rapido e sicuro in pochi giorni"
+
+#: .\myApp\templates\home.html:93
+msgid "More Than a Clinic"
+msgstr "Più di una clinica"
+
+#: .\myApp\templates\home.html:94
+msgid "Dental Destination is a destination for health and smiles!"
+msgstr "Dental Destination è una destinazione per la salute e i sorrisi!"
+
+#: .\myApp\templates\home.html:117
+msgid ""
+"Discover our premium dental services designed to give you the perfect smile "
+"you've always dreamed of"
+msgstr ""
+"Scopri i nostri servizi odontoiatrici premium pensati per regalarti il "
+"sorriso perfetto che hai sempre sognato"
+
+#: .\myApp\templates\home.html:124
+msgid ""
+"Complete oral rehabilitation with 6 strategically placed implants for "
+"maximum stability and comfort."
+msgstr ""
+"Riabilitazione orale completa con 6 impianti posizionati strategicamente per"
+" la massima stabilità e comfort."
+
+#: .\myApp\templates\home.html:126
+#| msgid "Final Restoration"
+msgid "Full arch restoration"
+msgstr "Restauro finale"
+
+#: .\myApp\templates\home.html:127
+#| msgid "Superior Stability"
+msgid "Superior stability"
+msgstr "Stabilità superiore"
+
+#: .\myApp\templates\home.html:128
+#| msgid "Natural Results"
+msgid "Natural-looking results"
+msgstr "Risultati in giornata"
+
+#: .\myApp\templates\home.html:129
+#| msgid "Long-Lasting Solution"
+msgid "Long-lasting solution"
+msgstr "Soluzione a vita"
+
+#: .\myApp\templates\home.html:136
+msgid "All on 4"
+msgstr "Tutto su 4"
+
+#: .\myApp\templates\home.html:137
+msgid ""
+"Revolutionary technique using 4 dental implants to support a full arch of "
+"replacement teeth."
+msgstr ""
+"Tecnica rivoluzionaria che utilizza 4 impianti dentali per sostenere "
+"un'arcata completa di denti sostitutivi."
+
+#: .\myApp\templates\home.html:139
+#| msgid "Fast Results"
+msgid "Immediate results"
+msgstr "Risultati in giornata"
+
+#: .\myApp\templates\home.html:140
+#| msgid "Cost-Effective"
+msgid "Cost-effective solution"
+msgstr "Conveniente"
+
+#: .\myApp\templates\home.html:141
+msgid "Minimal surgery required"
+msgstr "Intervento chirurgico minimo richiesto"
+
+#: .\myApp\templates\home.html:142
+msgid "Quick recovery time"
+msgstr "Tempo di recupero rapido"
+
+#: .\myApp\templates\home.html:149
+#| msgid "Hollywood Smile Dental Implants"
+msgid "Hollywood Smile"
+msgstr "Impianti dentali All-on-6"
+
+#: .\myApp\templates\home.html:150
+msgid ""
+"Achieve that perfect celebrity smile with our comprehensive cosmetic "
+"dentistry treatments."
+msgstr ""
+"Ottieni il sorriso perfetto delle celebrità con i nostri trattamenti "
+"completi di odontoiatria estetica."
+
+#: .\myApp\templates\home.html:152
+msgid "Porcelain veneers"
+msgstr "Faccette in porcellana"
+
+#: .\myApp\templates\home.html:153
+msgid "Teeth whitening"
+msgstr "sbiancamento dei denti"
+
+#: .\myApp\templates\home.html:154
+msgid "Perfect alignment"
+msgstr "Allineamento perfetto"
+
+#: .\myApp\templates\home.html:155
+msgid "Celebrity-grade results"
+msgstr "Risultati da celebrità"
+
+#: .\myApp\templates\home.html:162
+#| msgid "Dental Aesthetics"
+msgid "Dental Aligners"
+msgstr "Estetica dentale"
+
+#: .\myApp\templates\home.html:163
+msgid ""
+"Invisible, comfortable aligners that gradually straighten your teeth without"
+" traditional braces."
+msgstr ""
+"Allineatori invisibili e comodi che raddrizzano gradualmente i denti senza "
+"l'uso dei tradizionali apparecchi ortodontici."
+
+#: .\myApp\templates\home.html:165
+msgid "Nearly invisible"
+msgstr "Quasi invisibile"
+
+#: .\myApp\templates\home.html:166
+msgid "Removable convenience"
+msgstr "Comodità rimovibile"
+
+#: .\myApp\templates\home.html:167
+msgid "Comfortable treatment"
+msgstr "Trattamento confortevole"
+
+#: .\myApp\templates\home.html:168
+#| msgid "Predictability Rate"
+msgid "Predictable results"
+msgstr "Tasso di prevedibilità"
+
+#: .\myApp\templates\home.html:181
+msgid "Discover Dental Tourism in Albania with Dental Destination"
+msgstr "Scopri il turismo dentale in Albania con Dental Destination"
+
+#: .\myApp\templates\home.html:182
+msgid "Premium Smiles. Unforgettable Experience."
+msgstr "Sorrisi Premium. Un'esperienza indimenticabile."
+
+#: .\myApp\templates\home.html:184
+msgid ""
+"Albania is quickly becoming one of Europe's top dental tourism destinations "
+"— offering world-class dental care at a fraction of the cost you'd find "
+"elsewhere. Nestled in the heart of the Balkans and bordered by the stunning "
+"Adriatic and Ionian Seas, Albania combines high-quality medical services "
+"with breathtaking natural beauty and rich culture."
+msgstr ""
+"L'Albania sta rapidamente diventando una delle principali destinazioni "
+"europee per il turismo dentale, offrendo cure dentistiche di livello "
+"mondiale a una frazione del costo che troveresti altrove. Immersa nel cuore "
+"dei Balcani e bagnata dagli splendidi mari Adriatico e Ionio, l'Albania "
+"coniuga servizi medici di alta qualità con una bellezza naturale mozzafiato "
+"e una ricca cultura."
+
+#: .\myApp\templates\home.html:186
+msgid "At"
+msgstr "A"
+
+#: .\myApp\templates\home.html:186
+msgid ""
+"we provide not just exceptional dental care, but a full VIP experience from "
+"the moment you land."
+msgstr ""
+"Non solo offriamo cure odontoiatriche eccezionali, ma anche un'esperienza "
+"VIP completa fin dal momento del tuo arrivo."
+
+#: .\myApp\templates\home.html:195
+#, python-format
+msgid "Save up to 70%%"
+msgstr "Risparmia fino al 70%%"
+
+#: .\myApp\templates\home.html:201
+msgid "What We Offer:"
+msgstr "Cosa offriamo:"
+
+#: .\myApp\templates\home.html:206
+msgid "Advanced Dental Services"
+msgstr "Servizi odontoiatrici avanzati"
+
+#: .\myApp\templates\home.html:208
+msgid ""
+"From implants and veneers to cosmetic and restorative treatments, our expert"
+" dentists use the latest technology and techniques to give you the smile "
+"you've always dreamed of."
+msgstr ""
+"Dagli impianti e dalle faccette ai trattamenti estetici e restaurativi, i "
+"nostri dentisti esperti utilizzano le tecnologie e le tecniche più recenti "
+"per regalarti il sorriso che hai sempre sognato."
+
+#: .\myApp\templates\home.html:214
+#| msgid "Star Hotel Accommodation"
+msgid "5-Star Hotel Accommodation"
+msgstr "Sistemazione in hotel a stelle"
+
+#: .\myApp\templates\home.html:216
+msgid ""
+"Enjoy a relaxing stay in a luxury 5-star hotel included in your dental "
+"package. We ensure your comfort and recovery happen in the best environment "
+"possible."
+msgstr ""
+"Godetevi un soggiorno rilassante in un lussuoso hotel a 5 stelle incluso nel"
+" vostro pacchetto dentistico. Garantiamo il massimo comfort e la migliore "
+"guarigione possibile."
+
+#: .\myApp\templates\home.html:222
+#| msgid "VIP Transportation Service"
+msgid "VIP Airport Transfers & Taxi Service"
+msgstr "Servizio di trasporto VIP"
+
+#: .\myApp\templates\home.html:224
+msgid ""
+"From airport pick-up to clinic visits and sightseeing, our private VIP "
+"transfer service is at your disposal — clean, safe, and punctual."
+msgstr ""
+"Dal prelievo dall'aeroporto alle visite in clinica e alle visite turistiche,"
+" il nostro servizio di trasferimento VIP privato è a tua disposizione: "
+"pulito, sicuro e puntuale."
+
+#: .\myApp\templates\home.html:230
+#| msgid "Personalized movement patterns"
+msgid "Personalized Treatment Plans"
+msgstr "Assistenza personalizzata al paziente"
+
+#: .\myApp\templates\home.html:232
+msgid ""
+"Every patient is unique. That's why our specialists create customized "
+"treatment plans after thorough consultation — with zero hidden fees or "
+"surprises."
+msgstr ""
+"Ogni paziente è unico. Ecco perché i nostri specialisti elaborano piani di "
+"trattamento personalizzati dopo un'attenta consulenza, senza costi nascosti "
+"o sorprese."
+
+#: .\myApp\templates\home.html:238
+msgid "English-Speaking Staff"
+msgstr "Personale di lingua inglese"
+
+#: .\myApp\templates\home.html:240
+msgid ""
+"Our entire team speaks fluent English to make your experience smooth, clear,"
+" and stress-free."
+msgstr ""
+"Tutto il nostro team parla fluentemente inglese per rendere la tua "
+"esperienza fluida, chiara e senza stress."
+
+#: .\myApp\templates\home.html:250
+msgid "Cost Savings"
+msgstr "Risparmio sui costi"
+
+#: .\myApp\templates\home.html:254
+msgid "Hotel Quality"
+msgstr "Qualità dell'hotel"
+
+#: .\myApp\templates\home.html:264
+#| msgid "Why Choose All-on-4?"
+msgid "Why Choose Albania?"
+msgstr "Perché scegliere Dental Destination?"
+
+#: .\myApp\templates\home.html:267
+msgid "Save up to"
+msgstr "Risparmia fino a"
+
+#: .\myApp\templates\home.html:267
+msgid "compared to prices in Western Europe or the U.S."
+msgstr "rispetto ai prezzi dell'Europa occidentale o degli Stati Uniti."
+
+#: .\myApp\templates\home.html:270
+msgid "No long waiting lists – immediate appointments available"
+msgstr "Nessuna lunga lista d'attesa: appuntamenti immediati disponibili"
+
+#: .\myApp\templates\home.html:273
+msgid ""
+"Explore historic cities, crystal-clear beaches, and authentic Albanian "
+"cuisine while you heal"
+msgstr ""
+"Esplora città storiche, spiagge cristalline e l'autentica cucina albanese "
+"mentre ti curi"
+
+#: .\myApp\templates\home.html:276
+msgid "Warm hospitality and professional care throughout your stay"
+msgstr ""
+"Accoglienza calorosa e assistenza professionale durante tutto il soggiorno"
+
+#: .\myApp\templates\home.html:292
+#| msgid "Contact"
+msgid "Contact Us"
+msgstr "Contatti"
+
+#: .\myApp\templates\home.html:293
+msgid ""
+"Get in touch with our team. We're here to help and answer any questions you "
+"might have."
+msgstr ""
+"Contatta il nostro team. Siamo qui per aiutarti e rispondere a qualsiasi "
+"domanda tu possa avere."
+
+#: .\myApp\templates\home.html:323
+#| msgid "Send Message"
+msgid "Send us a message"
+msgstr "Invia messaggio"
+
+#: .\myApp\templates\home.html:324
+msgid "Fill out the form below and we'll get back to you within 24 hours."
+msgstr "Compila il modulo sottostante e ti risponderemo entro 24 ore."
+
+#: .\myApp\templates\home.html:327
+msgid "Thank you! Your message has been sent successfully."
+msgstr "Grazie! Il tuo messaggio è stato inviato con successo."
+
+#: .\myApp\templates\home.html:345
+#| msgid "Address"
+msgid "Email Address *"
+msgstr "Indirizzo"
+
+#: .\myApp\templates\home.html:350
+#| msgid "Your Phone Number"
+msgid "Phone Number"
+msgstr "Il tuo numero di telefono"
+
+#: .\myApp\templates\home.html:356
+#| msgid "Send Message"
+msgid "Message *"
+msgstr "Invia messaggio"
+
+#: .\myApp\templates\home.html:357
+msgid "How can we help you? Please describe your project or inquiry..."
+msgstr ""
+"Come possiamo aiutarti? Descrivi il tuo progetto o la tua richiesta..."
+
+#: .\myProject\settings.py:112
+msgid "English"
+msgstr "English"
+
+#: .\myProject\settings.py:113
+msgid "Italiano"
+msgstr "Italiano"
+
+#~ msgid "\"I can"
+#~ msgstr "\"Io posso"

@@ -1,0 +1,538 @@
+  <!DOCTYPE html>
+{% extends 'base/index.html' %}
+{% block title %} Hollywood Smile {% endblock %}
+{% load static %}
+{% load i18n %}
+{% block content %}
+
+
+
+  
+    <section class="hollywoodslime">
+    <div class="bg-animation"></div>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>{% trans "Hollywood Smile Dental Implants"%}</h1>
+                <p>{% trans "Transform your smile with premium dental implants. Advanced technology, expert care, and stunning results that last a lifetime."%}</p>
+                <a href="#cta" class="cta-button">{% trans "Get Your Dream Smile Today"%}</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">{% trans "Why Choose Our Dental Implants?"%}</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">🦷</div>
+                    <h3>{% trans "Premium Materials"%}</h3>
+                    <p>{% trans "We use only the highest quality titanium implants and ceramic crowns, ensuring durability and a natural appearance that blends seamlessly with your existing teeth."%}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3>{% trans "Advanced Technology"%}</h3>
+                    <p>{% trans "State-of-the-art 3D imaging and computer-guided implant placement ensure precise positioning and optimal results with minimal discomfort."%}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">👨‍⚕️</div>
+                    <h3>{% trans "Expert Specialists"%}</h3>
+                    <p>{% trans "Our board-certified oral surgeons and prosthodontists have over 20 years of combined experience in implant dentistry and cosmetic procedures."%}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💎</div>
+                    <h3>{% trans "Natural Results"%}</h3>
+                    <p>{% trans "Custom-designed implants that match your facial structure and natural tooth color, creating a Hollywood-worthy smile that looks and feels authentic."%}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>{% trans "Lifetime Warranty"%}</h3>
+                    <p>{% trans "We stand behind our work with comprehensive warranties and ongoing maintenance support to ensure your investment lasts a lifetime."%}</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">⏰</div>
+                    <h3>{% trans "Fast Results"%}</h3>
+                    <p>{% trans "Same-day temporary crowns available, with final restorations completed in just 3-6 months using our accelerated healing protocols."%}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="process scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">{% trans "Your Journey to a Perfect Smile"%}</h2>
+            <div class="process-timeline">
+                <div class="process-step">
+                    <div class="process-number">1</div>
+                    <div class="process-content">
+                        <h3>{% trans "Comprehensive Consultation"%}</h3>
+                        <p>{% trans "Detailed examination, 3D CT scans, and personalized treatment planning to design your perfect smile transformation."%}</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">2</div>
+                    <div class="process-content">
+                        <h3>{% trans "Precision Implant Placement"%}</h3>
+                        <p>{% trans "Computer-guided surgery ensures optimal positioning with minimal invasiveness and reduced healing time."%}</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">3</div>
+                    <div class="process-content">
+                        <h3>{% trans "Healing & Integration"%}</h3>
+                        <p>{% trans "Advanced healing protocols and temporary solutions maintain your appearance while implants fuse with your jawbone."%}</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="process-number">4</div>
+                    <div class="process-content">
+                        <h3>{% trans "Final Restoration"%}</h3>
+                        <p>{% trans "Custom-crafted permanent crowns are attached, completing your Hollywood smile transformation."%}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">{% trans "Transform Your Life"%}</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <div class="benefit-check">✓</div>
+                    <div>
+                        <h4>{% trans "Permanent Solution"%}</h4>
+                        <p>{% trans "Unlike dentures or bridges, implants are a permanent tooth replacement"%}</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-check">✓</div>
+                    <div>
+                        <h4>{% trans "Preserve Jawbone"%}</h4>
+                        <p>{% trans "Prevents bone loss and maintains facial structure"%}</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-check">✓</div>
+                    <div>
+                        <h4>{% trans "Natural Function"%}</h4>
+                        <p>{% trans "Eat, speak, and smile with complete confidence"%}</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-check">✓</div>
+                    <div>
+                        <h4>{% trans "No Dietary Restrictions"%}</h4>
+                        <p>{% trans "Enjoy all your favorite foods without worry"%}</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-check">✓</div>
+                    <div>
+                        <h4>{% trans "Boost Confidence"%}</h4>
+                        <p>{% trans "Regain your self-esteem with a beautiful, natural smile"%}</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-check">✓</div>
+                    <div>
+                        <h4>{% trans "Easy Maintenance"%}</h4>
+                        <p>{% trans "Care for implants just like natural teeth"%}</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Before/After Gallery Section -->
+    <section class="gallery scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">{% trans "Amazing Transformations"%}</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <div class="before-after">
+                        <div class="smile-preview">😟</div>
+                        <div class="arrow-icon">→</div>
+                        <div class="smile-preview">😁</div>
+                    </div>
+                    <h3>Sarah M.</h3>
+                    <p>{% trans "My confidence skyrocketed after getting my implants. I can't stop smiling!"%}</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="before-after">
+                        <div class="smile-preview">😬</div>
+                        <div class="arrow-icon">→</div>
+                        <div class="smile-preview">😄</div>
+                    </div>
+                    <h3>Michael R.</h3>
+                    <p>{% trans "Professional results that exceeded my expectations. Perfect bite and natural look."%}</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="before-after">
+                        <div class="smile-preview">🙁</div>
+                        <div class="arrow-icon">→</div>
+                        <div class="smile-preview">🤩</div>
+                    </div>
+                    <h3>Jennifer L.</h3>
+                    <p>{% trans "Life-changing experience. I look 10 years younger and feel amazing!"%}</p>
+                </div>
+                <div class="gallery-item">
+                    <div class="before-after">
+                        <div class="smile-preview">😐</div>
+                        <div class="arrow-icon">→</div>
+                        <div class="smile-preview">✨</div>
+                    </div>
+                    <h3>David K.</h3>
+                    <p>{% trans "The Hollywood smile I always dreamed of. Painless procedure, incredible results."%}</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patient Testimonials -->
+    <section class="testimonials scroll-reveal">
+        <div class="container">
+            <h2 class="section-title">{% trans "What Our Patients Say"%}</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        {% trans "The entire experience was beyond my expectations. From consultation to final results, every step was professional and comfortable. My new smile has transformed not just my appearance, but my entire confidence level."%}
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">EM</div>
+                        <div class="author-info">
+                            <h4>Emma Martinez</h4>
+                            <p>Marketing Executive</p>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        {% trans "I was terrified of dental procedures, but the team made me feel completely at ease. The technology they use is incredible, and the results speak for themselves. I can finally eat all my favorite foods again!"%}
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">JT</div>
+                        <div class="author-info">
+                            <h4>James Thompson</h4>
+                            <p>Restaurant Owner</p>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-text">
+                        {% trans "After years of hiding my smile, I finally feel like myself again. The implants look and feel so natural that I forget they're not my original teeth. Best investment I've ever made in myself."%}
+                    </div>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">LC</div>
+                        <div class="author-info">
+                            <h4>Lisa Chen</h4>
+                            <p>Teacher</p>
+                            <div class="stars">★★★★★</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section scroll-reveal" id="cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">{% trans "Ready for Your Hollywood Smile?"%}</h2>
+                <p class="cta-subtitle">{% trans "Join thousands of satisfied patients who have transformed their lives with our premium dental implant services. Your perfect smile is just one call away."%}</p>
+                
+                <div class="cta-buttons">
+                    <a href="tel:+355694869582" class="cta-button-large">
+                        📞 Call Now: +355 69 486 9582
+                    </a>
+                    
+                </div>
+
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <h3>{% trans "Visit Our Clinic"%}</h3>
+                        <p>Street Bardhok Biba<br>Tirane, Albania</p>
+                        
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">⏰</div>
+                        <h3>{% trans "Office Hours"%}</h3>
+                        <p>Mon-Fri: 8:00 AM - 6:00 PM<br>Sat: 9:00 AM - 4:00 PM<br>Sun: By Appointment</p>
+                    </div>
+                   
+                </div>
+            </div>
+        </div>
+    </section>
+</section>
+
+
+
+    <script>
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Scroll reveal animation
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('revealed');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Parallax effect for background
+        window.addEventListener('scroll', () => {
+            const scrolled = window.pageYOffset;
+            const parallax = document.querySelector('.bg-animation');
+            if (parallax) {
+                const speed = scrolled * 0.5;
+                parallax.style.transform = `translateY(${speed}px)`;
+            }
+        });
+
+        // Feature cards interactive animation
+        document.querySelectorAll('.feature-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                const icon = this.querySelector('.feature-icon');
+                if (icon) {
+                    icon.style.transform = 'rotateY(180deg)';
+                }
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                const icon = this.querySelector('.feature-icon');
+                if (icon) {
+                    icon.style.transform = 'rotateY(0deg)';
+                }
+            });
+        });
+
+        // Gallery items hover effect
+        document.querySelectorAll('.gallery-item').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                const previews = this.querySelectorAll('.smile-preview');
+                previews.forEach(preview => {
+                    preview.style.transform = 'scale(1.1) rotateY(5deg)';
+                });
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                const previews = this.querySelectorAll('.smile-preview');
+                previews.forEach(preview => {
+                    preview.style.transform = 'scale(1) rotateY(0deg)';
+                });
+            });
+        });
+
+        // Testimonial cards floating animation
+        document.querySelectorAll('.testimonial-card').forEach((card, index) => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px) rotateX(5deg)';
+                this.style.boxShadow = '0 25px 50px rgba(37, 150, 190, 0.3)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) rotateX(0deg)';
+                this.style.boxShadow = '0 10px 30px rgba(37, 150, 190, 0.1)';
+            });
+
+            // Add subtle floating animation with delay
+            setTimeout(() => {
+                card.style.animation = `floatCard ${3 + index * 0.5}s ease-in-out infinite`;
+            }, index * 200);
+        });
+
+        // CTA buttons ripple effect
+        document.querySelectorAll('.cta-button-large, .cta-button-secondary').forEach(button => {
+            button.addEventListener('click', function(e) {
+                const ripple = document.createElement('span');
+                const rect = this.getBoundingClientRect();
+                const size = Math.max(rect.width, rect.height);
+                const x = e.clientX - rect.left - size / 2;
+                const y = e.clientY - rect.top - size / 2;
+                
+                ripple.style.cssText = `
+                    position: absolute;
+                    border-radius: 50%;
+                    background: rgba(255, 255, 255, 0.3);
+                    transform: scale(0);
+                    animation: ripple 0.6s linear;
+                    width: ${size}px;
+                    height: ${size}px;
+                    left: ${x}px;
+                    top: ${y}px;
+                    pointer-events: none;
+                `;
+                
+                this.appendChild(ripple);
+                
+                setTimeout(() => {
+                    if (ripple.parentNode) {
+                        ripple.remove();
+                    }
+                }, 600);
+            });
+        });
+
+        // Contact items interactive hover
+        document.querySelectorAll('.contact-item').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                const icon = this.querySelector('.contact-icon');
+                if (icon) {
+                    icon.style.transform = 'scale(1.2) rotate(10deg)';
+                }
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                const icon = this.querySelector('.contact-icon');
+                if (icon) {
+                    icon.style.transform = 'scale(1) rotate(0deg)';
+                }
+            });
+        });
+
+        // Enhanced phone link interaction
+        const phoneLink = document.querySelector('a[href^="tel:"]');
+        if (phoneLink) {
+            phoneLink.addEventListener('mouseenter', function() {
+                this.style.transform = 'scale(1.05)';
+                this.style.boxShadow = '0 20px 40px rgba(37, 150, 190, 0.4)';
+            });
+            
+            phoneLink.addEventListener('mouseleave', function() {
+                this.style.transform = 'scale(1)';
+                this.style.boxShadow = '0 15px 35px rgba(37, 150, 190, 0.4)';
+            });
+        }
+
+        // Page loading animation
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '0';
+            document.body.style.transition = 'opacity 0.5s ease';
+            
+            setTimeout(() => {
+                document.body.style.opacity = '1';
+            }, 100);
+        });
+
+        // Interactive background particles effect
+        function createParticle() {
+            const particle = document.createElement('div');
+            particle.style.cssText = `
+                position: fixed;
+                width: 4px;
+                height: 4px;
+                background: rgba(37, 150, 190, 0.3);
+                border-radius: 50%;
+                pointer-events: none;
+                z-index: -1;
+                animation: particleFloat 6s linear infinite;
+            `;
+            
+            particle.style.left = Math.random() * window.innerWidth + 'px';
+            particle.style.top = window.innerHeight + 'px';
+            
+            document.body.appendChild(particle);
+            
+            setTimeout(() => {
+                if (particle.parentNode) {
+                    particle.remove();
+                }
+            }, 6000);
+        }
+
+        // Create particles periodically
+        setInterval(createParticle, 2000);
+
+        // Benefit items hover enhancement
+        document.querySelectorAll('.benefit-item').forEach(item => {
+            item.addEventListener('mouseenter', function() {
+                const check = this.querySelector('.benefit-check');
+                if (check) {
+                    check.style.transform = 'scale(1.2) rotate(360deg)';
+                    check.style.transition = 'transform 0.5s ease';
+                }
+            });
+            
+            item.addEventListener('mouseleave', function() {
+                const check = this.querySelector('.benefit-check');
+                if (check) {
+                    check.style.transform = 'scale(1) rotate(0deg)';
+                }
+            });
+        });
+
+        // Process steps animation enhancement
+        document.querySelectorAll('.process-number').forEach(number => {
+            number.addEventListener('mouseenter', function() {
+                this.style.transform = 'translate(-50%, -50%) scale(1.3) rotate(360deg)';
+                this.style.transition = 'transform 0.5s ease';
+            });
+            
+            number.addEventListener('mouseleave', function() {
+                this.style.transform = 'translate(-50%, -50%) scale(1) rotate(0deg)';
+            });
+        });
+
+        // Mobile touch enhancements
+        if ('ontouchstart' in window) {
+            document.querySelectorAll('.feature-card, .gallery-item, .testimonial-card').forEach(card => {
+                card.addEventListener('touchstart', function() {
+                    this.style.transform = 'scale(0.95)';
+                });
+                
+                card.addEventListener('touchend', function() {
+                    this.style.transform = 'scale(1)';
+                });
+            });
+        }
+
+        // Intersection Observer for process steps
+        const processObserver = new IntersectionObserver((entries) => {
+            entries.forEach((entry, index) => {
+                if (entry.isIntersecting) {
+                    setTimeout(() => {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }, index * 200);
+                }
+            });
+        });
+
+        document.querySelectorAll('.process-step').forEach(step => {
+            processObserver.observe(step);
+        });
+
+        console.log('Hollywood Smile Landing Page - All functions loaded successfully! 🦷✨');
+    </script>
+{% endblock%}
